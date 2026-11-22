@@ -1,0 +1,12 @@
+---
+title: "Coaches availability"
+title-block-style: none
+page-layout: full
+toc: false
+---
+
+```{=html}
+<p><a href="./">Back to Rowing</a></p>
+<iframe title="SABC coaches availability planner" src="../sabc/planner/index.html?view=coaches" style="width:100%;height:calc(100vh - 110px);min-height:720px;border:0;border-radius:12px" loading="eager"></iframe>
+<p><a href="../sabc/planner/?view=coaches" target="_blank" rel="noopener">Open coaches availability in a full window</a></p>
+```

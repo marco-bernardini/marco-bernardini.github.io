@@ -1,5 +1,8 @@
 import { DAYS, START, END, timeLabel, durationLabel, validateData, daySegments } from "./schedule.mjs";
 
+import { selectCoaches, isAvailable, availableWindows } from "./planner-view.mjs";
+
+const coachesView = new URLSearchParams(window.location.search).get("view") === "coaches";
 const $ = id => document.getElementById(id);
 const dayNames = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const palette = [["#fff0c5", "#6b5420"], ["#fce7eb", "#b31b3a"], ["#eae8e1", "#504e45"], ["#f8e6c5", "#88602a"], ["#f2ede2", "#7a7056"]];
@@ -25,6 +28,7 @@ function selectedMembers() {
 }
 
 function saveSelection() {
+  if (coachesView) return;
   try { localStorage.setItem(storageKey, JSON.stringify(selectedIds)); } catch { /* Private browsing may disable storage. */ }
 }
 
@@ -60,13 +64,17 @@ async function request(path, options = {}) {
 
 async function loadAvailability() {
   const result = validateData(await request("./data/availability.json"));
-  data = result;
+  const members = coachesView ? selectCoaches(result.members) : result.members;
+  data = { ...result, members, member_count: members.length };
   data.members.sort((a, b) => a.name.localeCompare(b.name, "en", { sensitivity: "base" }));
-  selectedIds = selectedIds.filter(id => data.members.some(member => member.id === id));
+  selectedIds = coachesView ? data.members.map(member => member.id)
+    : selectedIds.filter(id => data.members.some(member => member.id === id));
   saveSelection();
   $("member-search").disabled = false;
   $("toggle-picker").disabled = false;
-  $("member-total").textContent = `${data.members.length} club members · selections saved on this device`;
+  $("member-total").textContent = coachesView
+    ? `${data.members.length} coaches · green means at least one is available`
+    : `${data.members.length} club members · selections saved on this device`;
   const scraped = new Date(data.scraped_at);
   const stale = !Number.isFinite(scraped.getTime()) || Date.now() - scraped.getTime() > 24 * 60 * 60 * 1000;
   let formatted = "unknown";
@@ -111,7 +119,9 @@ function markActiveOption() {
 function renderOptions() {
   const query = $("member-search").value.trim().toLocaleLowerCase();
   matchingMembers = (data?.members || []).filter(member => member.name.toLocaleLowerCase().includes(query));
-  $("dropdown-caption").textContent = query ? `${matchingMembers.length} matching members` : `All ${data?.members.length || 0} club members`;
+  const noun = coachesView ? "coaches" : "members";
+  $("dropdown-caption").textContent = query ? `${matchingMembers.length} matching ${noun}`
+    : `All ${data?.members.length || 0} ${coachesView ? "coaches" : "club members"}`;
   const fragment = document.createDocumentFragment();
   matchingMembers.forEach((member, index) => {
     const chosen = selectedIds.includes(member.id);
@@ -178,8 +188,8 @@ function renderCalendar(members) {
   week = DAYS.map(day => daySegments(members, day));
   dayNames.forEach((name, index) => {
     const heading = el("div", `day-heading${index >= 5 ? " weekend" : ""}`);
-    const freeMinutes = week[index].filter(segment => !segment.busyIds.length).reduce((total, segment) => total + segment.end - segment.start, 0);
-    heading.append(el("span", "day-name", name), el("span", `day-free${members.length && freeMinutes ? " has-free" : ""}`, members.length ? `${durationLabel(freeMinutes)} shared` : "—"));
+    const freeMinutes = week[index].filter(segment => isAvailable(segment, members.length, coachesView)).reduce((total, segment) => total + segment.end - segment.start, 0);
+    heading.append(el("span", "day-name", name), el("span", `day-free${members.length && freeMinutes ? " has-free" : ""}`, members.length ? `${durationLabel(freeMinutes)} ${coachesView ? "covered" : "shared"}` : "—"));
     fragment.append(heading);
   });
   const rail = el("div", "time-rail");
@@ -194,20 +204,28 @@ function renderCalendar(members) {
     column.setAttribute("aria-label", dayNames[dayIndex]);
     segments.forEach(segment => {
       const busy = members.filter(member => segment.busyIds.includes(member.id));
-      const block = el("button", `calendar-block ${busy.length ? "busy" : "free"}`);
+      const free = isAvailable(segment, members.length, coachesView);
+      const available = members.filter(member => !segment.busyIds.includes(member.id));
+      const block = el("button", `calendar-block ${free ? "free" : "busy"}`);
       block.type = "button";
       block.id = `block-${dayIndex}-${segment.start}`;
       block.style.top = `${(segment.start - START) / (END - START) * 100}%`;
       block.style.height = `${(segment.end - segment.start) / (END - START) * 100}%`;
       const time = `${timeLabel(segment.start)}–${timeLabel(segment.end)}`;
-      const label = busy.length ? `${busy.length} unavailable` : "Everyone free";
-      const fullLabel = `${dayNames[dayIndex]}, ${time}. ${busy.length ? `Unavailable: ${busy.map(member => member.name).join(", ")}` : "Everyone selected is free"}.`;
+      const label = coachesView ? (free ? `${available.length} available` : "No coach available")
+        : (busy.length ? `${busy.length} unavailable` : "Everyone free");
+      const details = coachesView
+        ? (free ? `Available: ${available.map(member => member.name).join(", ")}${busy.length ? `. Unavailable: ${busy.map(member => member.name).join(", ")}` : ""}`
+          : `No selected coach is available. Unavailable: ${busy.map(member => member.name).join(", ")}`)
+        : (busy.length ? `Unavailable: ${busy.map(member => member.name).join(", ")}` : "Everyone selected is free");
+      const fullLabel = `${dayNames[dayIndex]}, ${time}. ${details}.`;
       block.title = fullLabel;
       block.setAttribute("aria-label", fullLabel);
       const height = (segment.end - segment.start) / 30 * slotHeight;
       if (height >= 25) block.append(el("span", "block-label", label));
       if (height >= 48) block.append(el("span", "block-time", time));
-      if (height >= 100 && busy.length) block.append(el("span", "block-names", busy.map(member => member.name).join(", ")));
+      const names = coachesView && free ? available : busy;
+      if (height >= 100 && names.length) block.append(el("span", "block-names", names.map(member => member.name).join(", ")));
       block.addEventListener("click", () => focusBlock(dayIndex, segment));
       column.append(block);
     });
@@ -221,7 +239,7 @@ function renderWindows(members) {
   let total = 0, count = 0;
   const fragment = document.createDocumentFragment();
   week.forEach((segments, dayIndex) => {
-    const free = segments.filter(segment => !segment.busyIds.length);
+    const free = availableWindows(segments, members.length, coachesView);
     if (!free.length) return;
     fragment.append(el("p", "window-day", dayNames[dayIndex]));
     for (const segment of free) {
@@ -230,16 +248,22 @@ function renderWindows(members) {
       const button = el("button", "window-button");
       button.type = "button";
       button.append(el("span", "", `${timeLabel(segment.start)} – ${timeLabel(segment.end)}`), el("span", "", durationLabel(segment.end - segment.start)));
-      button.setAttribute("aria-label", `${dayNames[dayIndex]} shared window ${timeLabel(segment.start)} to ${timeLabel(segment.end)}`);
+      button.setAttribute("aria-label", `${dayNames[dayIndex]} ${coachesView ? "coaching" : "shared"} window ${timeLabel(segment.start)} to ${timeLabel(segment.end)}`);
       button.addEventListener("click", () => focusBlock(dayIndex, segment, true));
       fragment.append(button);
     }
   });
-  if (!count) fragment.append(el("p", "muted-empty", members.length ? "No shared free time between 06:00 and 20:00 for this crew. Try removing a member." : "Select members to find a time together."));
+  if (!count) fragment.append(el("p", "muted-empty", coachesView
+    ? (members.length ? "No selected coach is available between 06:00 and 20:00. Add a coach to check more availability." : "Select a coach to see coaching availability.")
+    : (members.length ? "No shared free time between 06:00 and 20:00 for this crew. Try removing a member." : "Select members to find a time together.")));
   $("shared-windows").replaceChildren(fragment);
   $("window-count").textContent = members.length ? `${count} ${count === 1 ? "window" : "windows"}` : "—";
-  $("windows-summary").textContent = members.length ? `${durationLabel(total)} together across the week.` : "Your shared free time, at a glance.";
-  $("shared-total").textContent = members.length ? `${durationLabel(total)} shared · ${members.length} selected` : "Choose your crew to see shared hours";
+  $("windows-summary").textContent = coachesView
+    ? (members.length ? `${durationLabel(total)} with at least one coach available.` : "Select a coach to see covered hours.")
+    : (members.length ? `${durationLabel(total)} together across the week.` : "Your shared free time, at a glance.");
+  $("shared-total").textContent = members.length
+    ? `${durationLabel(total)} ${coachesView ? "covered" : "shared"} · ${members.length} selected`
+    : (coachesView ? "Select a coach to see covered hours" : "Choose your crew to see shared hours");
 }
 
 function render() {
@@ -275,10 +299,35 @@ document.addEventListener("pointerdown", event => { if (!$("member-picker").cont
 $("member-picker").addEventListener("focusout", event => { if (!$("member-picker").contains(event.relatedTarget)) setPicker(false); });
 $("clear-button").addEventListener("click", () => { selectedIds = []; saveSelection(); render(); renderOptions(); });
 
-try {
-  const saved = JSON.parse(localStorage.getItem(storageKey) || "[]");
-  if (Array.isArray(saved)) selectedIds = [...new Set(saved.filter(id => typeof id === "string"))];
-} catch { /* Start with an empty crew if saved settings cannot be read. */ }
+if (!coachesView) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey) || "[]");
+    if (Array.isArray(saved)) selectedIds = [...new Set(saved.filter(id => typeof id === "string"))];
+  } catch { /* Start with an empty crew if saved settings cannot be read. */ }
+}
+if (coachesView) {
+  document.title = "SABC — Coaches availability";
+  document.querySelector('meta[name="description"]').content = "Find times when at least one SABC coach is available.";
+  document.querySelector(".brand-subtitle").textContent = "Coaches availability";
+  document.querySelector(".brand").setAttribute("href", "../../rowing/");
+  document.querySelector(".brand").setAttribute("aria-label", "Back to Rowing");
+  document.querySelector("h1.sr-only").textContent = "Coaches availability";
+  $("selection-title").textContent = "Your coaches";
+  document.querySelector(".crew-panel .panel-description").textContent = "Starts with all four coaches selected. Remove or add them as needed.";
+  document.querySelector('label[for="member-search"]').textContent = "Search and select coaches";
+  $("member-search").placeholder = "Search coaches…";
+  $("toggle-picker").setAttribute("aria-label", "Show coach dropdown");
+  $("member-options").setAttribute("aria-label", "Coaches");
+  $("selected-members").setAttribute("aria-label", "Selected coaches");
+  $("crew-empty-label").textContent = "Select coaches to see availability.";
+  $("windows-title-label").textContent = "Coaching windows";
+  $("calendar-title").textContent = "Coaches availability";
+  $("free-legend").textContent = "At least one available";
+  $("busy-legend").textContent = "None available";
+  document.querySelector(".sidebar").setAttribute("aria-label", "Coach selection and coaching windows");
+  document.querySelector(".calendar-empty h3").textContent = "Choose your coaches";
+  document.querySelector(".calendar-empty p").textContent = "Select at least one coach to see availability.";
+}
 render();
 try { await loadAvailability(); }
 catch (error) {

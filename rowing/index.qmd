@@ -15,6 +15,10 @@ Plan your crew’s next session, or practise finding a boat’s balance.
   <span class="boat-card-art rowing-planner-art" aria-hidden="true"><img src="../sabc/planner/assets/sabc-logo.png" alt=""></span>
   <span class="boat-card-copy"><span class="boat-eyebrow">01 / CREW PLANNING</span><strong>SABC Planner</strong><span>Select your crew and find shared availability.</span><span class="boat-card-link">Open the planner <span aria-hidden="true">↗</span></span></span>
 </a>
+<a class="boat-game-card rowing-planner-card" href="coaches.html">
+  <span class="boat-card-art rowing-planner-art" aria-hidden="true"><img src="../sabc/planner/assets/sabc-logo.png" alt=""></span>
+  <span class="boat-card-copy"><span class="boat-eyebrow">COACHING</span><strong>Coaches availability</strong><span>Find times when at least one coach is available.</span><span class="boat-card-link">View coaching availability</span></span>
+</a>
 <a class="boat-game-card" href="../games/balance-the-boat/">
   <span class="boat-card-art" aria-hidden="true">
     <svg viewBox="0 0 480 200" fill="none">

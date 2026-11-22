@@ -29,7 +29,7 @@
     <div class="planner-layout">
       <aside class="sidebar" aria-label="Crew selection and shared windows">
         <section class="panel crew-panel" aria-labelledby="crew-title">
-          <div class="panel-heading"><h2 id="crew-title">Your crew <span class="count-badge" id="crew-count">0</span></h2><button id="clear-button" class="text-button" type="button" disabled>Clear all</button></div>
+          <div class="panel-heading"><h2 id="crew-title"><span id="selection-title">Your crew</span> <span class="count-badge" id="crew-count">0</span></h2><button id="clear-button" class="text-button" type="button" disabled>Clear all</button></div>
           <p class="panel-description">Add the people you want to row with.</p>
           <div class="member-picker" id="member-picker">
             <label class="sr-only" for="member-search">Search and select members</label>
@@ -44,12 +44,12 @@
             </div>
           </div>
           <div id="selected-members" class="selected-members" aria-label="Selected members"></div>
-          <p class="crew-empty" id="crew-empty"><span class="empty-avatars" aria-hidden="true"><i>+</i><i>+</i><i>+</i></span>Your crew will appear here.</p>
+          <p class="crew-empty" id="crew-empty"><span class="empty-avatars" aria-hidden="true"><i>+</i><i>+</i><i>+</i></span><span id="crew-empty-label">Your crew will appear here.</span></p>
           <p class="member-total" id="member-total">Loading members…</p>
         </section>
 
         <section class="panel windows-panel" aria-labelledby="windows-title">
-          <div class="panel-heading"><h2 id="windows-title"><span class="status-dot free-dot"></span>Shared windows</h2><span id="window-count" class="subtle-count">—</span></div>
+          <div class="panel-heading"><h2 id="windows-title"><span class="status-dot free-dot"></span><span id="windows-title-label">Shared windows</span></h2><span id="window-count" class="subtle-count">—</span></div>
           <p class="panel-description" id="windows-summary">Your shared free time, at a glance.</p>
           <div id="shared-windows" class="shared-windows"><p class="muted-empty">Select members to find a time together.</p></div>
         </section>
@@ -61,7 +61,7 @@
           <div><div class="calendar-title-line"><svg class="calendar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 11h18"/></svg><h2 id="calendar-title">Weekly availability</h2></div>
             <p id="calendar-subtitle">Monday – Sunday <span>·</span> 06:00 – 20:00</p>
           </div>
-          <div class="legend" aria-label="Calendar legend"><span><i class="legend-free"></i>Everyone free</span><span><i class="legend-busy"></i>Unavailable</span></div>
+          <div class="legend" aria-label="Calendar legend"><span><i class="legend-free"></i><span id="free-legend">Everyone free</span></span><span><i class="legend-busy"></i><span id="busy-legend">Unavailable</span></span></div>
         </div>
         <div class="calendar-scroll" id="calendar-scroll" tabindex="0" aria-label="Weekly calendar. Scroll for later times or more days on small screens.">
           <div class="calendar-grid" id="calendar-grid"></div>
