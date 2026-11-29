@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source_url": "https://sabc-woad.vercel.app/availability",
-  "scrape_started_at": "2026-11-20T17:11:48.798357+00:00",
-  "scraped_at": "2026-11-20T17:11:51.867467+00:00",
+  "scrape_started_at": "2026-11-29T14:43:36.656272+00:00",
+  "scraped_at": "2026-11-29T14:43:38.160219+00:00",
   "timezone": "Europe/London",
   "schedule_type": "recurring_weekly",
   "timezone_basis": "Assumed club local timezone; not supplied by the website",
@@ -15,8 +15,160 @@
   "member_count": 75,
   "members": [
     {
-      "id": "41880040-a8fa-81f1-9dfa-ed099a85d692",
-      "name": "adj",
+      "id": "42580040-a8fa-8115-9336-ef1cac09c2ff",
+      "name": "bibi",
+      "days": {
+        "monday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "tuesday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "wednesday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "thursday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "friday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "saturday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "sunday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "42480040-a8fa-811d-ab51-c561e6584e2b",
+      "name": "Lucia Skaven",
+      "days": {
+        "monday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "tuesday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "wednesday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "thursday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "friday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "saturday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "sunday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "42280040-a8fa-814c-9a3c-df1038d120e0",
+      "name": "Shreya Sharma",
       "days": {
         "monday": {
           "source_unavailable": [],
@@ -376,49 +528,21 @@
       "name": "Dimosthenis Gavriil Kollias (Demosthenes)",
       "days": {
         "monday": {
-          "source_unavailable": [
-            {
-              "start": "12:30",
-              "end": "15:15"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 750,
-              "end_minute": 915
-            }
-          ],
+          "source_unavailable": [],
+          "unavailable": [],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 750
-            },
-            {
-              "start_minute": 915,
               "end_minute": 1440
             }
           ]
         },
         "tuesday": {
-          "source_unavailable": [
-            {
-              "start": "11:15",
-              "end": "14:30"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 675,
-              "end_minute": 870
-            }
-          ],
+          "source_unavailable": [],
+          "unavailable": [],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 675
-            },
-            {
-              "start_minute": 870,
               "end_minute": 1440
             }
           ]
@@ -436,20 +560,20 @@
         "thursday": {
           "source_unavailable": [
             {
-              "start": "16:30",
+              "start": "14:00",
               "end": "21:45"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 990,
+              "start_minute": 840,
               "end_minute": 1305
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 990
+              "end_minute": 840
             },
             {
               "start_minute": 1305,
@@ -730,154 +854,107 @@
         "monday": {
           "source_unavailable": [
             {
-              "start": "10:30",
-              "end": "12:30"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 630,
-              "end_minute": 750
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 630
-            },
-            {
-              "start_minute": 750,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "tuesday": {
           "source_unavailable": [
             {
-              "start": "13:30",
-              "end": "17:30"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 810,
-              "end_minute": 1050
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 810
-            },
-            {
-              "start_minute": 1050,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "wednesday": {
           "source_unavailable": [
             {
-              "start": "13:30",
-              "end": "16:00"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 810,
-              "end_minute": 960
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 810
-            },
-            {
-              "start_minute": 960,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "thursday": {
           "source_unavailable": [
             {
-              "start": "09:30",
-              "end": "12:00"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 570,
-              "end_minute": 720
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 570
-            },
-            {
-              "start_minute": 720,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "friday": {
           "source_unavailable": [
             {
-              "start": "09:30",
-              "end": "13:30"
-            },
-            {
-              "start": "14:30",
-              "end": "18:30"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 570,
-              "end_minute": 810
-            },
-            {
-              "start_minute": 870,
-              "end_minute": 1110
+              "start_minute": 0,
+              "end_minute": 1440
             }
           ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 570
-            },
-            {
-              "start_minute": 810,
-              "end_minute": 870
-            },
-            {
-              "start_minute": 1110,
-              "end_minute": 1440
-            }
-          ]
+          "available": []
         },
         "saturday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "sunday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         }
       }
     },
@@ -1461,13 +1538,13 @@
           "source_unavailable": [
             {
               "start": "11:30",
-              "end": "16:45"
+              "end": "17:00"
             }
           ],
           "unavailable": [
             {
               "start_minute": 690,
-              "end_minute": 1005
+              "end_minute": 1020
             }
           ],
           "available": [
@@ -1476,7 +1553,7 @@
               "end_minute": 690
             },
             {
-              "start_minute": 1005,
+              "start_minute": 1020,
               "end_minute": 1440
             }
           ]
@@ -1485,13 +1562,13 @@
           "source_unavailable": [
             {
               "start": "12:30",
-              "end": "14:45"
+              "end": "20:00"
             }
           ],
           "unavailable": [
             {
               "start_minute": 750,
-              "end_minute": 885
+              "end_minute": 1200
             }
           ],
           "available": [
@@ -1500,7 +1577,7 @@
               "end_minute": 750
             },
             {
-              "start_minute": 885,
+              "start_minute": 1200,
               "end_minute": 1440
             }
           ]
@@ -1508,23 +1585,23 @@
         "wednesday": {
           "source_unavailable": [
             {
-              "start": "09:15",
-              "end": "16:45"
+              "start": "09:00",
+              "end": "15:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 555,
-              "end_minute": 1005
+              "start_minute": 540,
+              "end_minute": 900
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 555
+              "end_minute": 540
             },
             {
-              "start_minute": 1005,
+              "start_minute": 900,
               "end_minute": 1440
             }
           ]
@@ -1532,47 +1609,38 @@
         "thursday": {
           "source_unavailable": [
             {
-              "start": "13:15",
-              "end": "16:45"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 795,
-              "end_minute": 1005
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 795
-            },
-            {
-              "start_minute": 1005,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "friday": {
           "source_unavailable": [
             {
-              "start": "11:00",
-              "end": "15:30"
+              "start": "09:00",
+              "end": "16:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 660,
-              "end_minute": 930
+              "start_minute": 540,
+              "end_minute": 960
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 660
+              "end_minute": 540
             },
             {
-              "start_minute": 930,
+              "start_minute": 960,
               "end_minute": 1440
             }
           ]
@@ -1858,134 +1926,6 @@
             }
           ],
           "available": []
-        }
-      }
-    },
-    {
-      "id": "3f680040-a8fa-8154-a275-d84dacbeef19",
-      "name": "Alyssa Makena",
-      "days": {
-        "monday": {
-          "source_unavailable": [
-            {
-              "start": "11:00",
-              "end": "16:45"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 660,
-              "end_minute": 1005
-            }
-          ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 660
-            },
-            {
-              "start_minute": 1005,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "tuesday": {
-          "source_unavailable": [
-            {
-              "start": "00:00",
-              "end": "23:59"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 0,
-              "end_minute": 1440
-            }
-          ],
-          "available": []
-        },
-        "wednesday": {
-          "source_unavailable": [
-            {
-              "start": "00:00",
-              "end": "23:59"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 0,
-              "end_minute": 1440
-            }
-          ],
-          "available": []
-        },
-        "thursday": {
-          "source_unavailable": [
-            {
-              "start": "11:00",
-              "end": "16:45"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 660,
-              "end_minute": 1005
-            }
-          ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 660
-            },
-            {
-              "start_minute": 1005,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "friday": {
-          "source_unavailable": [
-            {
-              "start": "14:00",
-              "end": "18:00"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 840,
-              "end_minute": 1080
-            }
-          ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 840
-            },
-            {
-              "start_minute": 1080,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "saturday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "sunday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 1440
-            }
-          ]
         }
       }
     },
@@ -2313,26 +2253,17 @@
         "friday": {
           "source_unavailable": [
             {
-              "start": "10:00",
-              "end": "16:30"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 600,
-              "end_minute": 990
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 600
-            },
-            {
-              "start_minute": 990,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "saturday": {
           "source_unavailable": [],
@@ -2345,14 +2276,19 @@
           ]
         },
         "sunday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         }
       }
     },
@@ -2364,20 +2300,12 @@
           "source_unavailable": [
             {
               "start": "08:30",
-              "end": "13:30"
-            },
-            {
-              "start": "16:30",
               "end": "18:30"
             }
           ],
           "unavailable": [
             {
               "start_minute": 510,
-              "end_minute": 810
-            },
-            {
-              "start_minute": 990,
               "end_minute": 1110
             }
           ],
@@ -2385,10 +2313,6 @@
             {
               "start_minute": 0,
               "end_minute": 510
-            },
-            {
-              "start_minute": 810,
-              "end_minute": 990
             },
             {
               "start_minute": 1110,
@@ -2399,23 +2323,23 @@
         "tuesday": {
           "source_unavailable": [
             {
-              "start": "08:30",
-              "end": "20:30"
+              "start": "10:30",
+              "end": "16:30"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 510,
-              "end_minute": 1230
+              "start_minute": 630,
+              "end_minute": 990
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 510
+              "end_minute": 630
             },
             {
-              "start_minute": 1230,
+              "start_minute": 990,
               "end_minute": 1440
             }
           ]
@@ -2471,54 +2395,19 @@
         "friday": {
           "source_unavailable": [
             {
-              "start": "08:30",
-              "end": "16:00"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 510,
-              "end_minute": 960
+              "start_minute": 0,
+              "end_minute": 1440
             }
           ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 510
-            },
-            {
-              "start_minute": 960,
-              "end_minute": 1440
-            }
-          ]
+          "available": []
         },
         "saturday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "sunday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 1440
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "3f680040-a8fa-8132-a8c0-ce5f304aba53",
-      "name": "Simay Coskunkal",
-      "days": {
-        "monday": {
           "source_unavailable": [
             {
               "start": "00:00",
@@ -2532,6 +2421,59 @@
             }
           ],
           "available": []
+        },
+        "sunday": {
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ],
+          "available": []
+        }
+      }
+    },
+    {
+      "id": "3f680040-a8fa-8132-a8c0-ce5f304aba53",
+      "name": "Simay Coskunkal",
+      "days": {
+        "monday": {
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "09:00"
+            },
+            {
+              "start": "15:00",
+              "end": "17:00"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 0,
+              "end_minute": 540
+            },
+            {
+              "start_minute": 900,
+              "end_minute": 1020
+            }
+          ],
+          "available": [
+            {
+              "start_minute": 540,
+              "end_minute": 900
+            },
+            {
+              "start_minute": 1020,
+              "end_minute": 1440
+            }
+          ]
         },
         "tuesday": {
           "source_unavailable": [
@@ -2567,16 +2509,33 @@
           "source_unavailable": [
             {
               "start": "00:00",
-              "end": "23:59"
+              "end": "09:00"
+            },
+            {
+              "start": "13:00",
+              "end": "23:00"
             }
           ],
           "unavailable": [
             {
               "start_minute": 0,
-              "end_minute": 1440
+              "end_minute": 540
+            },
+            {
+              "start_minute": 780,
+              "end_minute": 1380
             }
           ],
-          "available": []
+          "available": [
+            {
+              "start_minute": 540,
+              "end_minute": 780
+            },
+            {
+              "start_minute": 1380,
+              "end_minute": 1440
+            }
+          ]
         },
         "friday": {
           "source_unavailable": [],
@@ -2604,14 +2563,19 @@
           "available": []
         },
         "sunday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         }
       }
     },
@@ -2943,13 +2907,13 @@
           "source_unavailable": [
             {
               "start": "08:45",
-              "end": "17:00"
+              "end": "18:00"
             }
           ],
           "unavailable": [
             {
               "start_minute": 525,
-              "end_minute": 1020
+              "end_minute": 1080
             }
           ],
           "available": [
@@ -2958,7 +2922,7 @@
               "end_minute": 525
             },
             {
-              "start_minute": 1020,
+              "start_minute": 1080,
               "end_minute": 1440
             }
           ]
@@ -2988,24 +2952,34 @@
           ]
         },
         "friday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "saturday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "sunday": {
           "source_unavailable": [],
@@ -3860,26 +3834,17 @@
         "monday": {
           "source_unavailable": [
             {
-              "start": "11:00",
-              "end": "22:00"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 660,
-              "end_minute": 1320
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 660
-            },
-            {
-              "start_minute": 1320,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "tuesday": {
           "source_unavailable": [
@@ -3908,26 +3873,17 @@
         "wednesday": {
           "source_unavailable": [
             {
-              "start": "09:00",
-              "end": "18:00"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 540,
-              "end_minute": 1080
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 540
-            },
-            {
-              "start_minute": 1080,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "thursday": {
           "source_unavailable": [
@@ -3956,38 +3912,17 @@
         "friday": {
           "source_unavailable": [
             {
-              "start": "11:00",
-              "end": "14:00"
-            },
-            {
-              "start": "17:00",
-              "end": "22:00"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 660,
-              "end_minute": 840
-            },
-            {
-              "start_minute": 1020,
-              "end_minute": 1320
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 660
-            },
-            {
-              "start_minute": 840,
-              "end_minute": 1020
-            },
-            {
-              "start_minute": 1320,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "saturday": {
           "source_unavailable": [
@@ -4076,20 +4011,20 @@
         "wednesday": {
           "source_unavailable": [
             {
-              "start": "10:00",
+              "start": "09:30",
               "end": "17:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 600,
+              "start_minute": 570,
               "end_minute": 1020
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 600
+              "end_minute": 570
             },
             {
               "start_minute": 1020,
@@ -4134,11 +4069,25 @@
           ]
         },
         "friday": {
-          "source_unavailable": [],
-          "unavailable": [],
+          "source_unavailable": [
+            {
+              "start": "09:00",
+              "end": "11:30"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 540,
+              "end_minute": 690
+            }
+          ],
           "available": [
             {
               "start_minute": 0,
+              "end_minute": 540
+            },
+            {
+              "start_minute": 690,
               "end_minute": 1440
             }
           ]
@@ -4170,19 +4119,23 @@
         "sunday": {
           "source_unavailable": [
             {
-              "start": "00:00",
-              "end": "23:45"
+              "start": "07:00",
+              "end": "14:30"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 0,
-              "end_minute": 1425
+              "start_minute": 420,
+              "end_minute": 870
             }
           ],
           "available": [
             {
-              "start_minute": 1425,
+              "start_minute": 0,
+              "end_minute": 420
+            },
+            {
+              "start_minute": 870,
               "end_minute": 1440
             }
           ]
@@ -4364,20 +4317,20 @@
         "monday": {
           "source_unavailable": [
             {
-              "start": "09:00",
+              "start": "11:00",
               "end": "17:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 540,
+              "start_minute": 660,
               "end_minute": 1020
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 540
+              "end_minute": 660
             },
             {
               "start_minute": 1020,
@@ -4388,48 +4341,52 @@
         "tuesday": {
           "source_unavailable": [
             {
-              "start": "13:00",
-              "end": "19:00"
+              "start": "12:00",
+              "end": "21:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 780,
-              "end_minute": 1140
+              "start_minute": 720,
+              "end_minute": 1260
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 780
+              "end_minute": 720
             },
             {
-              "start_minute": 1140,
+              "start_minute": 1260,
               "end_minute": 1440
             }
           ]
         },
         "wednesday": {
-          "source_unavailable": [],
-          "unavailable": [],
+          "source_unavailable": [
+            {
+              "start": "11:00",
+              "end": "15:00"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 660,
+              "end_minute": 900
+            }
+          ],
           "available": [
             {
               "start_minute": 0,
+              "end_minute": 660
+            },
+            {
+              "start_minute": 900,
               "end_minute": 1440
             }
           ]
         },
         "thursday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "friday": {
           "source_unavailable": [
             {
               "start": "00:00",
@@ -4443,6 +4400,30 @@
             }
           ],
           "available": []
+        },
+        "friday": {
+          "source_unavailable": [
+            {
+              "start": "08:00",
+              "end": "15:00"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 480,
+              "end_minute": 900
+            }
+          ],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 480
+            },
+            {
+              "start_minute": 900,
+              "end_minute": 1440
+            }
+          ]
         },
         "saturday": {
           "source_unavailable": [
@@ -4497,20 +4478,20 @@
         "tuesday": {
           "source_unavailable": [
             {
-              "start": "07:00",
+              "start": "08:45",
               "end": "09:30"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 420,
+              "start_minute": 525,
               "end_minute": 570
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 420
+              "end_minute": 525
             },
             {
               "start_minute": 570,
@@ -4545,23 +4526,23 @@
         "thursday": {
           "source_unavailable": [
             {
-              "start": "08:30",
-              "end": "23:45"
+              "start": "13:30",
+              "end": "17:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 510,
-              "end_minute": 1425
+              "start_minute": 810,
+              "end_minute": 1020
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 510
+              "end_minute": 810
             },
             {
-              "start_minute": 1425,
+              "start_minute": 1020,
               "end_minute": 1440
             }
           ]
@@ -4569,39 +4550,79 @@
         "friday": {
           "source_unavailable": [
             {
-              "start": "00:00",
-              "end": "23:59"
+              "start": "07:00",
+              "end": "09:30"
+            },
+            {
+              "start": "14:00",
+              "end": "15:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 0,
-              "end_minute": 1440
+              "start_minute": 420,
+              "end_minute": 570
+            },
+            {
+              "start_minute": 840,
+              "end_minute": 900
             }
           ],
-          "available": []
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 420
+            },
+            {
+              "start_minute": 570,
+              "end_minute": 840
+            },
+            {
+              "start_minute": 900,
+              "end_minute": 1440
+            }
+          ]
         },
         "saturday": {
           "source_unavailable": [
             {
+              "start": "11:00",
+              "end": "23:45"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 660,
+              "end_minute": 1425
+            }
+          ],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 660
+            },
+            {
+              "start_minute": 1425,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "sunday": {
+          "source_unavailable": [
+            {
               "start": "00:00",
-              "end": "23:59"
+              "end": "12:00"
             }
           ],
           "unavailable": [
             {
               "start_minute": 0,
-              "end_minute": 1440
+              "end_minute": 720
             }
           ],
-          "available": []
-        },
-        "sunday": {
-          "source_unavailable": [],
-          "unavailable": [],
           "available": [
             {
-              "start_minute": 0,
+              "start_minute": 720,
               "end_minute": 1440
             }
           ]
@@ -4759,40 +4780,21 @@
       "name": "Selma Schiller",
       "days": {
         "monday": {
-          "source_unavailable": [
-            {
-              "start": "00:00",
-              "end": "23:59"
-            }
-          ],
-          "unavailable": [
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ],
-          "available": []
+          ]
         },
         "tuesday": {
-          "source_unavailable": [
-            {
-              "start": "10:00",
-              "end": "15:00"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 600,
-              "end_minute": 900
-            }
-          ],
+          "source_unavailable": [],
+          "unavailable": [],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 600
-            },
-            {
-              "start_minute": 900,
               "end_minute": 1440
             }
           ]
@@ -5229,20 +5231,20 @@
         "tuesday": {
           "source_unavailable": [
             {
-              "start": "08:00",
+              "start": "10:00",
               "end": "16:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 480,
+              "start_minute": 600,
               "end_minute": 960
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 480
+              "end_minute": 600
             },
             {
               "start_minute": 960,
@@ -5376,62 +5378,49 @@
           ]
         },
         "tuesday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "wednesday": {
           "source_unavailable": [
             {
-              "start": "13:00",
-              "end": "15:45"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 780,
-              "end_minute": 945
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 780
-            },
-            {
-              "start_minute": 945,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "thursday": {
           "source_unavailable": [
             {
-              "start": "13:00",
-              "end": "15:45"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 780,
-              "end_minute": 945
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 780
-            },
-            {
-              "start_minute": 945,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "friday": {
           "source_unavailable": [
@@ -5597,166 +5586,107 @@
         "monday": {
           "source_unavailable": [
             {
-              "start": "09:00",
-              "end": "11:00"
-            },
-            {
-              "start": "14:30",
-              "end": "17:30"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 540,
-              "end_minute": 660
-            },
-            {
-              "start_minute": 870,
-              "end_minute": 1050
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 540
-            },
-            {
-              "start_minute": 660,
-              "end_minute": 870
-            },
-            {
-              "start_minute": 1050,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "tuesday": {
           "source_unavailable": [
             {
-              "start": "09:00",
-              "end": "11:00"
-            },
-            {
-              "start": "14:45",
-              "end": "20:45"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 540,
-              "end_minute": 660
-            },
-            {
-              "start_minute": 885,
-              "end_minute": 1245
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 540
-            },
-            {
-              "start_minute": 660,
-              "end_minute": 885
-            },
-            {
-              "start_minute": 1245,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "wednesday": {
           "source_unavailable": [
             {
-              "start": "08:00",
-              "end": "11:00"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 480,
-              "end_minute": 660
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 480
-            },
-            {
-              "start_minute": 660,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "thursday": {
           "source_unavailable": [
             {
-              "start": "12:30",
-              "end": "16:30"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 750,
-              "end_minute": 990
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 750
-            },
-            {
-              "start_minute": 990,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "friday": {
           "source_unavailable": [
             {
-              "start": "10:00",
-              "end": "13:00"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 600,
-              "end_minute": 780
+              "start_minute": 0,
+              "end_minute": 1440
             }
           ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 600
-            },
-            {
-              "start_minute": 780,
-              "end_minute": 1440
-            }
-          ]
+          "available": []
         },
         "saturday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "sunday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         }
       }
     },
@@ -6083,107 +6013,142 @@
         "monday": {
           "source_unavailable": [
             {
-              "start": "00:00",
-              "end": "23:59"
+              "start": "12:00",
+              "end": "17:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 0,
-              "end_minute": 1440
+              "start_minute": 720,
+              "end_minute": 1020
             }
           ],
-          "available": []
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 720
+            },
+            {
+              "start_minute": 1020,
+              "end_minute": 1440
+            }
+          ]
         },
         "tuesday": {
           "source_unavailable": [
             {
-              "start": "00:00",
-              "end": "23:59"
+              "start": "09:00",
+              "end": "15:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 0,
-              "end_minute": 1440
+              "start_minute": 540,
+              "end_minute": 900
             }
           ],
-          "available": []
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 540
+            },
+            {
+              "start_minute": 900,
+              "end_minute": 1440
+            }
+          ]
         },
         "wednesday": {
           "source_unavailable": [
             {
-              "start": "00:00",
+              "start": "12:00",
               "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 0,
-              "end_minute": 1440
+              "start_minute": 720,
+              "end_minute": 1439
             }
           ],
-          "available": []
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 720
+            },
+            {
+              "start_minute": 1439,
+              "end_minute": 1440
+            }
+          ]
         },
         "thursday": {
           "source_unavailable": [
             {
-              "start": "00:00",
-              "end": "23:59"
+              "start": "09:30",
+              "end": "16:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 0,
-              "end_minute": 1440
+              "start_minute": 570,
+              "end_minute": 960
             }
           ],
-          "available": []
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 570
+            },
+            {
+              "start_minute": 960,
+              "end_minute": 1440
+            }
+          ]
         },
         "friday": {
           "source_unavailable": [
             {
-              "start": "00:00",
-              "end": "23:59"
+              "start": "12:00",
+              "end": "18:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 0,
-              "end_minute": 1440
+              "start_minute": 720,
+              "end_minute": 1080
             }
           ],
-          "available": []
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 720
+            },
+            {
+              "start_minute": 1080,
+              "end_minute": 1440
+            }
+          ]
         },
         "saturday": {
-          "source_unavailable": [
-            {
-              "start": "00:00",
-              "end": "23:59"
-            }
-          ],
-          "unavailable": [
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ],
-          "available": []
+          ]
         },
         "sunday": {
-          "source_unavailable": [
-            {
-              "start": "00:00",
-              "end": "23:59"
-            }
-          ],
-          "unavailable": [
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ],
-          "available": []
+          ]
         }
       }
     },
@@ -6487,36 +6452,32 @@
         "monday": {
           "source_unavailable": [
             {
-              "start": "09:00",
-              "end": "16:00"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 540,
-              "end_minute": 960
+              "start_minute": 0,
+              "end_minute": 1440
             }
           ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 540
-            },
-            {
-              "start_minute": 960,
-              "end_minute": 1440
-            }
-          ]
+          "available": []
         },
         "tuesday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "wednesday": {
           "source_unavailable": [],
@@ -6546,47 +6507,46 @@
         "friday": {
           "source_unavailable": [
             {
-              "start": "00:00",
-              "end": "23:59"
+              "start": "10:30",
+              "end": "12:30"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 0,
-              "end_minute": 1440
+              "start_minute": 630,
+              "end_minute": 750
             }
           ],
-          "available": []
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 630
+            },
+            {
+              "start_minute": 750,
+              "end_minute": 1440
+            }
+          ]
         },
         "saturday": {
-          "source_unavailable": [
-            {
-              "start": "00:00",
-              "end": "23:59"
-            }
-          ],
-          "unavailable": [
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ],
-          "available": []
+          ]
         },
         "sunday": {
-          "source_unavailable": [
-            {
-              "start": "00:00",
-              "end": "23:59"
-            }
-          ],
-          "unavailable": [
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ],
-          "available": []
+          ]
         }
       }
     },
@@ -6597,23 +6557,35 @@
         "monday": {
           "source_unavailable": [
             {
-              "start": "12:15",
-              "end": "16:45"
+              "start": "07:15",
+              "end": "09:45"
+            },
+            {
+              "start": "13:45",
+              "end": "17:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 735,
-              "end_minute": 1005
+              "start_minute": 435,
+              "end_minute": 585
+            },
+            {
+              "start_minute": 825,
+              "end_minute": 1020
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 735
+              "end_minute": 435
             },
             {
-              "start_minute": 1005,
+              "start_minute": 585,
+              "end_minute": 825
+            },
+            {
+              "start_minute": 1020,
               "end_minute": 1440
             }
           ]
@@ -6621,23 +6593,23 @@
         "tuesday": {
           "source_unavailable": [
             {
-              "start": "10:30",
-              "end": "13:15"
+              "start": "08:30",
+              "end": "17:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 630,
-              "end_minute": 795
+              "start_minute": 510,
+              "end_minute": 1020
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 630
+              "end_minute": 510
             },
             {
-              "start_minute": 795,
+              "start_minute": 1020,
               "end_minute": 1440
             }
           ]
@@ -6645,20 +6617,20 @@
         "wednesday": {
           "source_unavailable": [
             {
-              "start": "07:30",
+              "start": "08:30",
               "end": "20:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 450,
+              "start_minute": 510,
               "end_minute": 1200
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 450
+              "end_minute": 510
             },
             {
               "start_minute": 1200,
@@ -6669,23 +6641,23 @@
         "thursday": {
           "source_unavailable": [
             {
-              "start": "07:45",
-              "end": "21:00"
+              "start": "09:45",
+              "end": "19:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 465,
-              "end_minute": 1260
+              "start_minute": 585,
+              "end_minute": 1140
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 465
+              "end_minute": 585
             },
             {
-              "start_minute": 1260,
+              "start_minute": 1140,
               "end_minute": 1440
             }
           ]
@@ -6693,23 +6665,23 @@
         "friday": {
           "source_unavailable": [
             {
-              "start": "07:45",
-              "end": "13:00"
+              "start": "12:00",
+              "end": "19:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 465,
-              "end_minute": 780
+              "start_minute": 720,
+              "end_minute": 1140
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 465
+              "end_minute": 720
             },
             {
-              "start_minute": 780,
+              "start_minute": 1140,
               "end_minute": 1440
             }
           ]
@@ -6892,44 +6864,35 @@
         "wednesday": {
           "source_unavailable": [
             {
-              "start": "08:45",
-              "end": "11:00"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 525,
-              "end_minute": 660
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 525
-            },
-            {
-              "start_minute": 660,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "thursday": {
           "source_unavailable": [
             {
-              "start": "14:00",
+              "start": "13:00",
               "end": "20:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 840,
+              "start_minute": 780,
               "end_minute": 1200
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 840
+              "end_minute": 780
             },
             {
               "start_minute": 1200,
@@ -6938,11 +6901,25 @@
           ]
         },
         "friday": {
-          "source_unavailable": [],
-          "unavailable": [],
+          "source_unavailable": [
+            {
+              "start": "10:00",
+              "end": "17:00"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 600,
+              "end_minute": 1020
+            }
+          ],
           "available": [
             {
               "start_minute": 0,
+              "end_minute": 600
+            },
+            {
+              "start_minute": 1020,
               "end_minute": 1440
             }
           ]
@@ -6986,95 +6963,53 @@
         "monday": {
           "source_unavailable": [
             {
-              "start": "13:30",
-              "end": "20:45"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 810,
-              "end_minute": 1245
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 810
-            },
-            {
-              "start_minute": 1245,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "tuesday": {
           "source_unavailable": [
             {
-              "start": "10:30",
-              "end": "15:30"
-            },
-            {
-              "start": "17:00",
-              "end": "21:30"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 630,
-              "end_minute": 930
-            },
-            {
-              "start_minute": 1020,
-              "end_minute": 1290
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 630
-            },
-            {
-              "start_minute": 930,
-              "end_minute": 1020
-            },
-            {
-              "start_minute": 1290,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "wednesday": {
           "source_unavailable": [
             {
-              "start": "13:30",
-              "end": "16:15"
-            },
-            {
-              "start": "18:30",
-              "end": "22:00"
+              "start": "11:00",
+              "end": "23:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 810,
-              "end_minute": 975
-            },
-            {
-              "start_minute": 1110,
-              "end_minute": 1320
+              "start_minute": 660,
+              "end_minute": 1380
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 810
+              "end_minute": 660
             },
             {
-              "start_minute": 975,
-              "end_minute": 1110
-            },
-            {
-              "start_minute": 1320,
+              "start_minute": 1380,
               "end_minute": 1440
             }
           ]
@@ -7092,46 +7027,47 @@
         "friday": {
           "source_unavailable": [
             {
-              "start": "10:30",
-              "end": "15:15"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 630,
-              "end_minute": 915
+              "start_minute": 0,
+              "end_minute": 1440
             }
           ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 630
-            },
-            {
-              "start_minute": 915,
-              "end_minute": 1440
-            }
-          ]
+          "available": []
         },
         "saturday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "sunday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         }
       }
     },
@@ -7142,62 +7078,59 @@
         "monday": {
           "source_unavailable": [
             {
-              "start": "13:00",
-              "end": "20:00"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 780,
-              "end_minute": 1200
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 780
-            },
-            {
-              "start_minute": 1200,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "tuesday": {
           "source_unavailable": [
             {
-              "start": "10:00",
-              "end": "17:00"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 600,
-              "end_minute": 1020
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 600
-            },
-            {
-              "start_minute": 1020,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "wednesday": {
           "source_unavailable": [
             {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ],
+          "available": []
+        },
+        "thursday": {
+          "source_unavailable": [
+            {
               "start": "10:00",
-              "end": "22:00"
+              "end": "14:00"
             }
           ],
           "unavailable": [
             {
               "start_minute": 600,
-              "end_minute": 1320
+              "end_minute": 840
             }
           ],
           "available": [
@@ -7206,31 +7139,7 @@
               "end_minute": 600
             },
             {
-              "start_minute": 1320,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "thursday": {
-          "source_unavailable": [
-            {
-              "start": "09:00",
-              "end": "22:00"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 540,
-              "end_minute": 1320
-            }
-          ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 540
-            },
-            {
-              "start_minute": 1320,
+              "start_minute": 840,
               "end_minute": 1440
             }
           ]
@@ -7239,7 +7148,7 @@
           "source_unavailable": [
             {
               "start": "09:30",
-              "end": "12:00"
+              "end": "11:30"
             },
             {
               "start": "15:00",
@@ -7249,7 +7158,7 @@
           "unavailable": [
             {
               "start_minute": 570,
-              "end_minute": 720
+              "end_minute": 690
             },
             {
               "start_minute": 900,
@@ -7262,7 +7171,7 @@
               "end_minute": 570
             },
             {
-              "start_minute": 720,
+              "start_minute": 690,
               "end_minute": 900
             },
             {
@@ -7272,24 +7181,34 @@
           ]
         },
         "saturday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "sunday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         }
       }
     },
@@ -7324,20 +7243,20 @@
         "tuesday": {
           "source_unavailable": [
             {
-              "start": "09:30",
+              "start": "15:00",
               "end": "23:45"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 570,
+              "start_minute": 900,
               "end_minute": 1425
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 570
+              "end_minute": 900
             },
             {
               "start_minute": 1425,
@@ -7372,6 +7291,54 @@
         "thursday": {
           "source_unavailable": [
             {
+              "start": "15:00",
+              "end": "23:45"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 900,
+              "end_minute": 1425
+            }
+          ],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 900
+            },
+            {
+              "start_minute": 1425,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "friday": {
+          "source_unavailable": [
+            {
+              "start": "09:30",
+              "end": "13:30"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 570,
+              "end_minute": 810
+            }
+          ],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 570
+            },
+            {
+              "start_minute": 810,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "saturday": {
+          "source_unavailable": [
+            {
               "start": "14:00",
               "end": "23:45"
             }
@@ -7387,50 +7354,6 @@
               "start_minute": 0,
               "end_minute": 840
             },
-            {
-              "start_minute": 1425,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "friday": {
-          "source_unavailable": [
-            {
-              "start": "09:30",
-              "end": "23:45"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 570,
-              "end_minute": 1425
-            }
-          ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 570
-            },
-            {
-              "start_minute": 1425,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "saturday": {
-          "source_unavailable": [
-            {
-              "start": "00:00",
-              "end": "23:45"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 0,
-              "end_minute": 1425
-            }
-          ],
-          "available": [
             {
               "start_minute": 1425,
               "end_minute": 1440
@@ -7822,31 +7745,73 @@
           ]
         },
         "tuesday": {
-          "source_unavailable": [],
-          "unavailable": [],
+          "source_unavailable": [
+            {
+              "start": "06:15",
+              "end": "08:30"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 375,
+              "end_minute": 510
+            }
+          ],
           "available": [
             {
               "start_minute": 0,
+              "end_minute": 375
+            },
+            {
+              "start_minute": 510,
               "end_minute": 1440
             }
           ]
         },
         "wednesday": {
-          "source_unavailable": [],
-          "unavailable": [],
+          "source_unavailable": [
+            {
+              "start": "06:15",
+              "end": "08:30"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 375,
+              "end_minute": 510
+            }
+          ],
           "available": [
             {
               "start_minute": 0,
+              "end_minute": 375
+            },
+            {
+              "start_minute": 510,
               "end_minute": 1440
             }
           ]
         },
         "thursday": {
-          "source_unavailable": [],
-          "unavailable": [],
+          "source_unavailable": [
+            {
+              "start": "06:15",
+              "end": "08:30"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 375,
+              "end_minute": 510
+            }
+          ],
           "available": [
             {
               "start_minute": 0,
+              "end_minute": 375
+            },
+            {
+              "start_minute": 510,
               "end_minute": 1440
             }
           ]
@@ -7854,20 +7819,20 @@
         "friday": {
           "source_unavailable": [
             {
-              "start": "06:00",
+              "start": "06:15",
               "end": "10:30"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 360,
+              "start_minute": 375,
               "end_minute": 630
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 360
+              "end_minute": 375
             },
             {
               "start_minute": 630,
@@ -7878,23 +7843,23 @@
         "saturday": {
           "source_unavailable": [
             {
-              "start": "08:00",
-              "end": "10:00"
+              "start": "10:00",
+              "end": "17:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 480,
-              "end_minute": 600
+              "start_minute": 600,
+              "end_minute": 1020
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 480
+              "end_minute": 600
             },
             {
-              "start_minute": 600,
+              "start_minute": 1020,
               "end_minute": 1440
             }
           ]
@@ -7902,119 +7867,23 @@
         "sunday": {
           "source_unavailable": [
             {
-              "start": "08:00",
-              "end": "10:00"
+              "start": "10:00",
+              "end": "17:00"
             }
           ],
           "unavailable": [
-            {
-              "start_minute": 480,
-              "end_minute": 600
-            }
-          ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 480
-            },
             {
               "start_minute": 600,
-              "end_minute": 1440
+              "end_minute": 1020
             }
-          ]
-        }
-      }
-    },
-    {
-      "id": "29780040-a8fa-8136-9044-e314409e6d0b",
-      "name": "Agastya Rao",
-      "days": {
-        "monday": {
-          "source_unavailable": [],
-          "unavailable": [],
+          ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "tuesday": {
-          "source_unavailable": [
+              "end_minute": 600
+            },
             {
-              "start": "00:00",
-              "end": "23:59"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 0,
-              "end_minute": 1440
-            }
-          ],
-          "available": []
-        },
-        "wednesday": {
-          "source_unavailable": [
-            {
-              "start": "00:00",
-              "end": "23:59"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 0,
-              "end_minute": 1440
-            }
-          ],
-          "available": []
-        },
-        "thursday": {
-          "source_unavailable": [
-            {
-              "start": "00:00",
-              "end": "23:59"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 0,
-              "end_minute": 1440
-            }
-          ],
-          "available": []
-        },
-        "friday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "saturday": {
-          "source_unavailable": [
-            {
-              "start": "00:00",
-              "end": "23:59"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 0,
-              "end_minute": 1440
-            }
-          ],
-          "available": []
-        },
-        "sunday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
-            {
-              "start_minute": 0,
+              "start_minute": 1020,
               "end_minute": 1440
             }
           ]
@@ -8229,23 +8098,23 @@
         "monday": {
           "source_unavailable": [
             {
-              "start": "12:00",
-              "end": "15:00"
+              "start": "16:00",
+              "end": "17:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 720,
-              "end_minute": 900
+              "start_minute": 960,
+              "end_minute": 1020
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 720
+              "end_minute": 960
             },
             {
-              "start_minute": 900,
+              "start_minute": 1020,
               "end_minute": 1440
             }
           ]
@@ -8300,34 +8169,49 @@
           "available": []
         },
         "friday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "saturday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "sunday": {
-          "source_unavailable": [],
-          "unavailable": [],
-          "available": [
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         }
       }
     },
@@ -8864,20 +8748,20 @@
         "tuesday": {
           "source_unavailable": [
             {
-              "start": "09:00",
+              "start": "11:00",
               "end": "13:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 540,
+              "start_minute": 660,
               "end_minute": 780
             }
           ],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 540
+              "end_minute": 660
             },
             {
               "start_minute": 780,
@@ -8886,102 +8770,6 @@
           ]
         },
         "wednesday": {
-          "source_unavailable": [
-            {
-              "start": "09:00",
-              "end": "11:00"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 540,
-              "end_minute": 660
-            }
-          ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 540
-            },
-            {
-              "start_minute": 660,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "thursday": {
-          "source_unavailable": [
-            {
-              "start": "17:30",
-              "end": "19:00"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 1050,
-              "end_minute": 1140
-            }
-          ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 1050
-            },
-            {
-              "start_minute": 1140,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "friday": {
-          "source_unavailable": [
-            {
-              "start": "15:00",
-              "end": "16:00"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 900,
-              "end_minute": 960
-            }
-          ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 900
-            },
-            {
-              "start_minute": 960,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "saturday": {
-          "source_unavailable": [
-            {
-              "start": "14:00",
-              "end": "15:30"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 840,
-              "end_minute": 930
-            }
-          ],
-          "available": [
-            {
-              "start_minute": 0,
-              "end_minute": 840
-            },
-            {
-              "start_minute": 930,
-              "end_minute": 1440
-            }
-          ]
-        },
-        "sunday": {
           "source_unavailable": [],
           "unavailable": [],
           "available": [
@@ -8990,6 +8778,70 @@
               "end_minute": 1440
             }
           ]
+        },
+        "thursday": {
+          "source_unavailable": [
+            {
+              "start": "15:30",
+              "end": "19:00"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 930,
+              "end_minute": 1140
+            }
+          ],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 930
+            },
+            {
+              "start_minute": 1140,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "friday": {
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ]
+        },
+        "saturday": {
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ],
+          "available": []
+        },
+        "sunday": {
+          "source_unavailable": [
+            {
+              "start": "00:00",
+              "end": "23:59"
+            }
+          ],
+          "unavailable": [
+            {
+              "start_minute": 0,
+              "end_minute": 1440
+            }
+          ],
+          "available": []
         }
       }
     },
@@ -9000,194 +8852,107 @@
         "monday": {
           "source_unavailable": [
             {
-              "start": "14:00",
-              "end": "23:45"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 840,
-              "end_minute": 1425
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 840
-            },
-            {
-              "start_minute": 1425,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "tuesday": {
           "source_unavailable": [
             {
-              "start": "10:00",
-              "end": "23:45"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 600,
-              "end_minute": 1425
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 600
-            },
-            {
-              "start_minute": 1425,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "wednesday": {
           "source_unavailable": [
             {
-              "start": "09:00",
-              "end": "23:45"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 540,
-              "end_minute": 1425
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 540
-            },
-            {
-              "start_minute": 1425,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "thursday": {
           "source_unavailable": [
             {
-              "start": "11:00",
-              "end": "23:45"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 660,
-              "end_minute": 1425
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 660
-            },
-            {
-              "start_minute": 1425,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "friday": {
           "source_unavailable": [
             {
-              "start": "10:00",
+              "start": "00:00",
               "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 600,
-              "end_minute": 1439
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 600
-            },
-            {
-              "start_minute": 1439,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "saturday": {
           "source_unavailable": [
             {
-              "start": "15:00",
+              "start": "00:00",
               "end": "23:59"
-            },
-            {
-              "start": "01:00",
-              "end": "10:00"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 60,
-              "end_minute": 600
-            },
-            {
-              "start_minute": 900,
-              "end_minute": 1439
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 60
-            },
-            {
-              "start_minute": 600,
-              "end_minute": 900
-            },
-            {
-              "start_minute": 1439,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "sunday": {
           "source_unavailable": [
             {
-              "start": "15:00",
-              "end": "23:45"
-            },
-            {
-              "start": "01:00",
-              "end": "10:00"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 60,
-              "end_minute": 600
-            },
-            {
-              "start_minute": 900,
-              "end_minute": 1425
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 60
-            },
-            {
-              "start_minute": 600,
-              "end_minute": 900
-            },
-            {
-              "start_minute": 1425,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         }
       }
     },
@@ -9338,34 +9103,24 @@
       "name": "Paul Weiland",
       "days": {
         "monday": {
-          "source_unavailable": [
-            {
-              "start": "00:00",
-              "end": "23:59"
-            }
-          ],
-          "unavailable": [
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ],
-          "available": []
+          ]
         },
         "tuesday": {
-          "source_unavailable": [
-            {
-              "start": "00:00",
-              "end": "23:59"
-            }
-          ],
-          "unavailable": [
+          "source_unavailable": [],
+          "unavailable": [],
+          "available": [
             {
               "start_minute": 0,
               "end_minute": 1440
             }
-          ],
-          "available": []
+          ]
         },
         "wednesday": {
           "source_unavailable": [],
@@ -9388,25 +9143,11 @@
           ]
         },
         "friday": {
-          "source_unavailable": [
-            {
-              "start": "08:00",
-              "end": "12:00"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 480,
-              "end_minute": 720
-            }
-          ],
+          "source_unavailable": [],
+          "unavailable": [],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 480
-            },
-            {
-              "start_minute": 720,
               "end_minute": 1440
             }
           ]
@@ -9860,26 +9601,17 @@
         "monday": {
           "source_unavailable": [
             {
-              "start": "09:00",
-              "end": "17:00"
+              "start": "00:00",
+              "end": "23:59"
             }
           ],
           "unavailable": [
             {
-              "start_minute": 540,
-              "end_minute": 1020
-            }
-          ],
-          "available": [
-            {
               "start_minute": 0,
-              "end_minute": 540
-            },
-            {
-              "start_minute": 1020,
               "end_minute": 1440
             }
-          ]
+          ],
+          "available": []
         },
         "tuesday": {
           "source_unavailable": [
@@ -9912,25 +9644,11 @@
           "available": []
         },
         "thursday": {
-          "source_unavailable": [
-            {
-              "start": "09:00",
-              "end": "20:00"
-            }
-          ],
-          "unavailable": [
-            {
-              "start_minute": 540,
-              "end_minute": 1200
-            }
-          ],
+          "source_unavailable": [],
+          "unavailable": [],
           "available": [
             {
               "start_minute": 0,
-              "end_minute": 540
-            },
-            {
-              "start_minute": 1200,
               "end_minute": 1440
             }
           ]
