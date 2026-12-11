@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Meet Joyce · Animation study</title>
+  <link rel="stylesheet" href="preview.css">
+  <script src="preview.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><span class="eyebrow">A LITTLE COMPANY</span><h1>Meet Joyce.</h1>
+      <p>Silver curls. Floppy ears. Always up for a run.</p></header>
+    <section class="stage" aria-label="Joyce animation preview">
+      <span class="stage-note">A very good boy, in motion.</span>
+      <div class="dog-position" id="dog-position"><div id="dog-facing">
+        <object id="joyce" data="joyce.svg" type="image/svg+xml" aria-label="Animated Joyce, a silver poodle">Joyce animation. <a href="joyce.svg">Open the SVG</a>.</object>
+      </div></div>
+      <div class="ground" aria-hidden="true"></div>
+      <span class="state" id="state" role="status" aria-live="polite">Running</span>
+    </section>
+    <div class="controls" role="group" aria-label="Joyce’s movements">
+      <button type="button" data-motion="idle" aria-pressed="false">Rest</button>
+      <button type="button" data-motion="run" aria-pressed="true">Run</button>
+      <button type="button" data-motion="jump" aria-pressed="false">Jump</button>
+      <button type="button" data-motion="bow" aria-pressed="false">Play bow</button>
+      <button type="button" id="pause" aria-pressed="false">Pause</button>
+    </div>
+    <label class="follow"><input type="checkbox" id="follow"> <span>Let Joyce follow my cursor</span></label>
+    <p class="hint" id="hint">Try the movements above, or let him follow you. Click empty space to make him jump; the next click gets a play bow.</p>
+    <footer><a href="joyce.svg" download="joyce.svg">Download animated SVG <span aria-hidden="true">↗</span></a><span>Drawn from Joyce’s photographs.</span></footer>
+    <p class="error" id="error" hidden>The animation could not load. <a href="joyce.svg">Open Joyce directly</a>.</p>
+  </main>
+</body>
+</html>

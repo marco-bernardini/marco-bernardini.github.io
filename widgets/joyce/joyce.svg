@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="360" height="300" role="img" aria-labelledby="title desc" data-motion="run">
+  <title id="title">Joyce, the silver poodle</title>
+  <desc id="desc">A slender, long-legged portrait of Joyce with charcoal curls, a long tapered silver muzzle, floppy ears, a blue collar and a little blue name tag.</desc>
+  <defs>
+    <linearGradient id="coat" x1="0" y1="0" x2="0.25" y2="1">
+      <stop stop-color="#82888c"/><stop offset=".48" stop-color="#60676d"/><stop offset="1" stop-color="#424950"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#c8ccca"/><stop offset=".5" stop-color="#a5adb0"/><stop offset="1" stop-color="#77838c"/>
+    </linearGradient>
+    <linearGradient id="ear" x1="0" y1="0" x2="1" y2=".8">
+      <stop stop-color="#b3bbbd"/><stop offset=".45" stop-color="#8a959d"/><stop offset="1" stop-color="#596671"/>
+    </linearGradient>
+    <linearGradient id="blue" x2="0" y2="1">
+      <stop stop-color="#4085b4"/><stop offset="1" stop-color="#204b79"/>
+    </linearGradient>
+    <pattern id="curls" width="19" height="22" patternUnits="userSpaceOnUse">
+      <path d="M1 6c-2-4 4-7 5-3s-3 7-4 4m9 4c-4-3 1-7 4-5s1 6-1 5M4 17c-3-3 2-6 4-3s-1 5-2 4m9 3q-3-3 0-5" fill="none" stroke="#d3d6d7" stroke-opacity=".23" stroke-width="1.15" stroke-linecap="round"/>
+      <path d="M3 9q5 0 4-5m7 9q4-1 3-4M7 20q4-1 3-5" fill="none" stroke="#313b48" stroke-opacity=".25" stroke-width="1" stroke-linecap="round"/>
+    </pattern>
+    <!-- A tucked abdomen, narrow limbs and a tapered muzzle follow Joyce's photos. -->
+    <path id="body-shape" d="M85 136c-3-7 1-14 8-16 4-5 10-6 16-4 9-3 16-1 23-1 14 0 26 3 39 2 12 0 23-7 34-4 10 1 18 9 21 19 3 12 0 26-10 33-8 6-19 7-28 4-12-3-20-12-32-15-13-3-23-2-35 3-10 5-19 8-27 2-8-5-12-15-9-23Z"/>
+    <path id="neck-shape" d="M204 158c-2-20 7-44 18-64 6-12 18-14 23-5 5 12-1 36-7 53-4 12-9 23-17 26-7 3-14-2-17-10Z"/>
+    <path id="upper-leg" d="M-6-4C-8 8-5 20-5 33q-2 6 1 9 4 3 8-1 2-3 0-8L6-2Z"/>
+    <path id="hind-leg" d="M-8-5C-14 5-11 16-6 24l4 11q-2 5 1 7 4 3 7-1 2-3 0-8L3 20Q12 6 8-2Z"/>
+    <path id="lower-leg" d="M-4-3C-6 8-3 22-4 33c-1 4-6 5-6 9 0 3 6 4 11 3 6 1 10-1 10-4 0-4-6-4-7-7L4-2Z"/>
+    <path id="head-shape" d="M223 78c-6-4-7-10-3-15-1-6 4-11 10-11 3-6 10-8 15-5 5-3 11-1 14 2 7-1 13 3 14 9 6 3 7 9 7 15l5 9c8 4 19 6 31 8l13 1q7 2 5 9c-1 5-9 9-17 11l-28 7c-9 2-16 4-22 1-13-2-24-8-31-18-7-6-12-14-13-23Z"/>
+  </defs>
+  <style>
+    /* Keep this file self-contained: it works as an img, object, or inline SVG. */
+    .outline{stroke:#424b57;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+    .leg,.shin,.torso,.head,.tail,.ear,.tag,.eye,.shadow{transform-box:view-box}
+    .leg,.shin{transform-origin:0 0}
+    .torso{transform-origin:170px 170px}.head{transform-origin:230px 129px}
+    .tail{transform-origin:88px 139px}.ear{transform-origin:237px 70px}
+    .tag{transform-origin:242px 139px}.eye{transform-origin:270px 77px}
+    .shadow{transform-origin:174px 257px}
+    .far{opacity:.88}
+    svg[data-motion="run"] .torso{animation:bound .64s infinite linear}
+    svg[data-motion="run"] .rear-far{animation:hind .64s -.32s infinite linear}
+    svg[data-motion="run"] .rear-near{animation:hind .64s infinite linear}
+    svg[data-motion="run"] .front-far{animation:fore .64s -.23s infinite linear}
+    svg[data-motion="run"] .front-near{animation:fore .64s -.55s infinite linear}
+    svg[data-motion="run"] .rear-far .shin{animation:hock .64s -.32s infinite linear}
+    svg[data-motion="run"] .rear-near .shin{animation:hock .64s infinite linear}
+    svg[data-motion="run"] .front-far .shin{animation:wrist .64s -.23s infinite linear}
+    svg[data-motion="run"] .front-near .shin{animation:wrist .64s -.55s infinite linear}
+    svg[data-motion="run"] .head{animation:head-bob .64s infinite ease-in-out}
+    svg[data-motion="run"] .ear{animation:ear-flop .64s infinite ease-in-out}
+    svg[data-motion="run"] .tag{animation:tag-swing .64s infinite ease-in-out}
+    svg[data-motion="run"] .shadow{animation:shadow-run .64s infinite ease-in-out}
+    svg[data-motion="idle"] .torso{animation:breathe 3s infinite ease-in-out}
+    svg[data-motion="idle"] .eye{animation:blink 5.6s infinite}
+    svg[data-motion="idle"] .tail{animation:wag 1.3s infinite ease-in-out}
+    svg[data-motion="jump"] .torso{animation:jump .95s both cubic-bezier(.3,0,.5,1)}
+    svg[data-motion="jump"] .front-near,svg[data-motion="jump"] .front-far{animation:tuck-front .95s both}
+    svg[data-motion="jump"] .rear-near,svg[data-motion="jump"] .rear-far{animation:tuck-rear .95s both}
+    svg[data-motion="jump"] .shin{animation:tuck-shin .95s both}
+    svg[data-motion="jump"] .ear{animation:jump-ear .95s both}
+    svg[data-motion="jump"] .shadow{animation:shadow-jump .95s both}
+    svg[data-motion="bow"] .torso{animation:bow 1.5s both ease-in-out}
+    svg[data-motion="bow"] .front-near,svg[data-motion="bow"] .front-far{animation:bow-leg 1.5s both ease-in-out}
+    svg[data-motion="bow"] .tail{animation:wag .22s infinite ease-in-out}
+    svg[data-paused="true"] *{animation-play-state:paused!important}
+    @keyframes bound{0%,100%{transform:translateY(-5px) rotate(-2deg)}25%{transform:translateY(2px) rotate(1deg)}50%{transform:translateY(-9px) rotate(2deg)}75%{transform:translateY(-1px) rotate(-1deg)}}
+    @keyframes hind{0%,100%{transform:rotate(-48deg)}24%{transform:rotate(-7deg)}50%{transform:rotate(36deg)}75%{transform:rotate(8deg)}}
+    @keyframes fore{0%,100%{transform:rotate(44deg)}25%{transform:rotate(4deg)}50%{transform:rotate(-43deg)}75%{transform:rotate(-8deg)}}
+    @keyframes hock{0%,100%{transform:rotate(56deg)}25%{transform:rotate(15deg)}50%{transform:rotate(0deg)}75%{transform:rotate(66deg)}}
+    @keyframes wrist{0%,100%{transform:rotate(-68deg)}25%{transform:rotate(-12deg)}50%{transform:rotate(4deg)}75%{transform:rotate(-15deg)}}
+    @keyframes head-bob{0%,100%{transform:rotate(2deg)}50%{transform:rotate(-4deg) translateY(2px)}}
+    @keyframes ear-flop{0%,100%{transform:rotate(9deg)}50%{transform:rotate(-14deg) translateY(-2px)}}
+    @keyframes tag-swing{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(19deg)}}
+    @keyframes shadow-run{0%,100%{transform:scaleX(.89);opacity:.12}50%{transform:scaleX(.79);opacity:.08}25%,75%{transform:scaleX(1);opacity:.17}}
+    @keyframes breathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.012)}}
+    @keyframes blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.08)}}
+    @keyframes wag{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(12deg)}}
+    @keyframes jump{0%,100%{transform:none}12%{transform:translateY(7px) scaleY(.93)}44%{transform:translateY(-32px) rotate(-5deg)}65%{transform:translateY(-28px) rotate(4deg)}88%{transform:translateY(4px) scaleY(.95)}}
+    @keyframes tuck-front{0%,100%{transform:none}30%,65%{transform:rotate(-65deg)}}
+    @keyframes tuck-rear{0%,100%{transform:none}30%,65%{transform:rotate(40deg)}}
+    @keyframes tuck-shin{0%,100%{transform:none}30%,65%{transform:rotate(-55deg)}}
+    @keyframes jump-ear{0%,100%{transform:none}40%{transform:rotate(-27deg)}80%{transform:rotate(18deg)}}
+    @keyframes shadow-jump{0%,100%{transform:scale(1);opacity:.14}45%,65%{transform:scale(.62);opacity:.06}}
+    @keyframes bow{0%,100%{transform:none}25%,75%{transform:rotate(14deg) translateY(7px)}}
+    @keyframes bow-leg{0%,100%{transform:none}25%,75%{transform:rotate(-29deg)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <ellipse class="shadow" cx="174" cy="257" rx="107" ry="9" fill="#253449" opacity=".14"/>
+  <g class="torso">
+    <g class="tail outline" fill="url(#coat)">
+      <path d="M89 143C64 136 57 122 58 106c0-10 4-19 9-25 3-3 6-1 5 3-7 15-7 30 7 42l13 8Z"/>
+      <path d="M61 90c-5-3-5-8-2-11-1-5 3-9 7-8 4-4 9-1 9 3 5 1 6 6 3 9 1 5-4 9-8 7-3 4-7 3-9 0Z"/>
+      <path d="M64 76q6-3 7 1t-5 5m7 0q3 3-1 5" fill="none" stroke="#c2c5c5" stroke-width="1.5" opacity=".5"/>
+    </g>
+    <!-- The far legs sit behind the body. Each leg has a separate knee/hock. -->
+    <g transform="translate(109 156)" class="far"><g class="leg rear-far outline" fill="#535c67">
+      <use href="#hind-leg"/><g transform="translate(0 39)"><g class="shin"><use href="#lower-leg"/><use href="#lower-leg" fill="url(#curls)" stroke="none"/></g></g>
+    </g></g>
+    <g transform="translate(215 160)" class="far"><g class="leg front-far outline" fill="#606b77">
+      <use href="#upper-leg"/><g transform="translate(0 39)"><g class="shin"><use href="#lower-leg"/><use href="#lower-leg" fill="url(#curls)" stroke="none"/></g></g>
+    </g></g>
+    <use href="#body-shape" fill="url(#coat)" class="outline"/>
+    <use href="#body-shape" fill="url(#curls)"/>
+    <path d="M101 123q44-5 90 0" stroke="#c8cbca" stroke-width="3" opacity=".13" fill="none" stroke-linecap="round"/>
+    <use href="#neck-shape" fill="url(#coat)" class="outline"/>
+    <use href="#neck-shape" fill="url(#curls)"/>
+    <g transform="translate(96 162)"><g class="leg rear-near outline" fill="url(#coat)">
+      <use href="#hind-leg"/><use href="#hind-leg" fill="url(#curls)" stroke="none"/>
+      <g transform="translate(0 39)"><g class="shin"><use href="#lower-leg"/><use href="#lower-leg" fill="url(#curls)" stroke="none"/><path d="M2 40v3m-4-4v4" stroke="#a5aaad" stroke-width="1"/></g></g>
+    </g></g>
+    <g transform="translate(205 166)"><g class="leg front-near outline" fill="url(#coat)">
+      <use href="#upper-leg"/><use href="#upper-leg" fill="url(#curls)" stroke="none"/>
+      <g transform="translate(0 39)"><g class="shin"><use href="#lower-leg"/><use href="#lower-leg" fill="url(#curls)" stroke="none"/><path d="M2 40v3m-4-4v4" stroke="#a5aaad" stroke-width="1"/></g></g>
+    </g></g>
+    <g class="head">
+      <path d="M216 114q14 10 33 8l-3 11q-20 2-35-9Z" fill="url(#blue)" stroke="#183c60" stroke-width="2"/>
+      <path d="m222 122 8 3-2 7-8-3Z" fill="#b4c5ce" stroke="#334b62" stroke-width="1.5"/>
+      <g class="tag">
+        <circle cx="242" cy="138" r="5" stroke="#b5c1c8" stroke-width="2" fill="none"/>
+        <path d="M233 145q-3-5-6-1t1 7q-4 5 1 7t6-3l10 2q2 5 6 2t1-7q4-4 1-7t-7 1Z" fill="#367fb4" stroke="#163d66" stroke-width="1.3"/>
+        <text x="240" y="152.5" text-anchor="middle" font-family="sans-serif" font-size="5.4" font-weight="700" fill="#eff5fa" transform="rotate(8 240 151)">JOYCE</text>
+      </g>
+      <use href="#head-shape" fill="url(#silver)" class="outline"/>
+      <path d="M225 65q5-10 14-9m-4-4q7-3 11 3m4-2q9 0 12 7m-36 11q6-6 12-3m7-6q9-4 14 1m5-1q8 2 9 8" fill="none" stroke="#e1e3dc" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+      <!-- The bridge slopes into a long, narrow wedge, rather than a round muzzle. -->
+      <path d="M273 87q18 6 42 8l13 1q5 2 3 5c-6 5-18 8-29 10l-19 4c-8 1-13-3-15-9" fill="#b5bdbf"/>
+      <path d="M277 86q19 6 39 8l7 1-3 4q-22-1-41-5Z" fill="#7e8a94" opacity=".65"/>
+      <path d="M284 95q4-2 6 1m6 1q4-2 6 1m-22 7q4-2 6 0m11-1q4-2 6 0m7-5 4 1" fill="none" stroke="#7c8a92" stroke-opacity=".55" stroke-width="1.1" stroke-linecap="round"/>
+      <path d="M281 111q21-2 43-10" fill="none" stroke="#46535e" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M323 89q8-2 12 1c2 3-1 8-5 9-4 0-9-6-7-10Z" fill="#1e2832"/>
+      <ellipse cx="329" cy="91" rx="3" ry="1.1" fill="#9eaab2" transform="rotate(8 329 91)"/>
+      <g class="eye">
+        <path d="M263 75q5-6 11-1" fill="none" stroke="#68727b" stroke-width="2.7" stroke-linecap="round"/>
+        <ellipse cx="270" cy="78" rx="4.9" ry="5.7" fill="#252f3a"/>
+        <ellipse cx="271" cy="79" rx="2.8" ry="3.9" fill="#714e35"/>
+        <ellipse cx="271.5" cy="79" rx="2" ry="3.5" fill="#151e27"/>
+        <circle cx="271.6" cy="75.8" r="1.5" fill="#fff"/><circle cx="268.5" cy="81" r=".7" fill="#d4e0e5"/>
+      </g>
+      <g class="ear">
+        <path d="M235 68c-10 2-15 13-15 25-4 12-5 28-2 38-2 7 5 14 10 12 5 3 12-2 12-8 5-10 4-21 3-31 2-14 3-30-8-36Z" fill="url(#ear)" class="outline"/>
+        <path d="M230 78c-6 10 0 17-4 26s-6 21-2 30m11-54c-4 11 1 19-3 28s-2 20 0 28m7-39c-2 8 2 16-2 24s1 14-3 17" fill="none" stroke="#cbd0cd" stroke-width="1.8" stroke-linecap="round" opacity=".7"/>
+        <path d="M227 86q6 4 0 12m6 10q5 4 0 11m-11 0q5 3 0 10" fill="none" stroke="#4d5c6b" stroke-width="1.3" opacity=".5" stroke-linecap="round"/>
+      </g>
+      <path d="M227 66q4-9 11-6m-2-7q7-2 11 4" fill="none" stroke="#d5d9d4" stroke-width="2.3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
