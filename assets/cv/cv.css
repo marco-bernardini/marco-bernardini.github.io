@@ -44,13 +44,38 @@
   height: 40px;
   transform: translate(-50%, -50%);
 }
-#cv .stop::after {
-  content: "";
+#cv .connector {
   position: absolute;
   top: 50%;
   right: 32px;
   width: calc(var(--x) - 12px);
   border-top: 1px dotted #ccc;
+  pointer-events: none;
+  transform-origin: right;
+}
+#cv .connector::after {
+  content: "";
+  position: absolute;
+  inset: -1px 0 0;
+  height: 1px;
+  background: #343a40;
+  opacity: .58;
+  transform: scaleX(0);
+  transform-origin: right;
+}
+#cv .stop:is([aria-current=step], :focus-visible) .connector::after {
+  transform: scaleX(1);
+}
+#cv .traveller {
+  position: absolute;
+  z-index: 1;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #343a40;
+  box-shadow: 0 0 0 5px #343a4026;
+  transform: translate(-50%, -50%);
+  opacity: 0;
   pointer-events: none;
 }
 #cv .stop::before {
@@ -65,7 +90,7 @@
   background: white;
   border-radius: 50%;
 }
-#cv .stop:is([aria-current=step], :hover)::before {
+#cv .stop:is([aria-current=step], :focus-visible)::before {
   background: #343a40;
   outline: 1px solid #343a40;
   outline-offset: 3px;
@@ -85,7 +110,36 @@
 #cv .label b { display: block; font-size: 16px; font-weight: 500 }
 #cv .label b span::after { content: " - " }
 #cv .label small { display: block; color: #666; font-size: 14px; margin-top: 2px }
-#cv .stop:is([aria-current=step], :hover) :is(.label, small) { color: #343a40 }
+#cv .stop:is([aria-current=step], :focus-visible) :is(.label, small) { color: #343a40 }
+#cv .stop[aria-current=step] b { font-weight: 600 }
+@media (hover: hover) {
+  #cv .stop:hover::before { background: #343a40; scale: 1.18; transform-origin: top left }
+  #cv .stop:hover .connector::after { transform: scaleX(1) }
+  #cv .stop:hover :is(.label, small) { color: #343a40 }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #cv .stop::before { transition: background .18s, scale .22s, outline-offset .25s }
+  #cv .stop[aria-current=step]::after {
+    content: "";
+    position: absolute;
+    inset: 13px;
+    border: 1px solid #343a40;
+    border-radius: 50%;
+    opacity: 0;
+    pointer-events: none;
+    animation: cv-arrive .58s ease-out var(--arrival);
+  }
+  #cv .connector::after { transition: transform .24s ease-out }
+  #cv .stop[aria-current=step] .connector::after {
+    transition: transform .38s cubic-bezier(.22,.7,.2,1) var(--arrival);
+  }
+  #cv .label, #cv .label small { transition: color .3s, translate .35s ease-out }
+  #cv .stop[aria-current=step] .label { translate: 4px 0 }
+}
+@keyframes cv-arrive {
+  from { opacity: .55; transform: scale(.8) }
+  to { opacity: 0; transform: scale(2.35) }
+}
 #cv .stop:focus-visible .label { outline: 1px solid; outline-offset: 3px }
 #cv .pdf {
   display: flex;
@@ -129,7 +183,8 @@
   #cv { font-size: 16px; letter-spacing: .6px }
   #cv.ready .cv-timeline { height: var(--band); border: none; border-bottom: 1px solid var(--edge) }
   #cv .field { margin: 0 }
-  #cv .stop::after, #cv .label b span::after { display: none }
+  #cv .connector, #cv .label b span::after { display: none }
+  #cv .stop[aria-current=step] .label { translate: 0 -2px }
   #cv .label {
     right: auto;
     left: 50%;
