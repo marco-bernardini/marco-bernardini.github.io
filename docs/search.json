@@ -373,30 +373,9 @@
   {
     "objectID": "cv.html",
     "href": "cv.html",
-    "title": "CV",
+    "title": "Curriculum vitae",
     "section": "",
-    "text": "MPhil in Economics - Graduation year: 2027\n\n\n\nBSc in Economics - Graduated with 110/110 cum laude"
-  },
-  {
-    "objectID": "cv.html#education",
-    "href": "cv.html#education",
-    "title": "CV",
-    "section": "",
-    "text": "MPhil in Economics - Graduation year: 2027\n\n\n\nBSc in Economics - Graduated with 110/110 cum laude"
-  },
-  {
-    "objectID": "cv.html#work-experience",
-    "href": "cv.html#work-experience",
-    "title": "CV",
-    "section": "Work Experience",
-    "text": "Work Experience\n\nSDG Group Italy\n\nFinancial Services Consultant\n\nServed as Project Manager for a high-impact data solution for a major banking institution, overseeing delivery of secure data entry systems, ETL pipelines for structured ingestion and executive dashboards tailored for bank leadership. Ensured full project delivery on time and within scope, coordinating a cross-functional team of engineers and stakeholders.\nDesigned and implemented a fully operational custom CRM platform to manage the business unit’s pipeline, client segmentation, and opportunity tracking (demo with anonymized data available here)\nLed the redefinition of the company’s insurance vertical value proposition, working across business units to align offerings and strategy.\nCo-developed client pitch decks and strategic proposals in collaboration with unit directors; actively participated in client meetings and pitch sessions, contributing to 3 successful deal closures.\n\n\n\n\nLeonardo Assicurazioni\nLeonardo Assicurazioni is a leading insurance distributor with a robust network of over 400 consultants based in Milan. After three years in technical roles, I founded and led the company’s data analytics office for five years. I scaled the function from a solo effort to a three-analyst team by 2023, providing direct management and training.\n\nData Analytics & BI Lead\n\nBuilt core reporting tools in Python and 50+ PBI dashboards used by 500+ salespeople and 100+ staff.\nProposed and implemented KPIs across multiple departments, standardizing performance tracking and enabling data-driven decision-making at scale.\nDeveloped predictive models (OLS, KNN, Logistic Regression, Decision Tree) for client segmentation, campaign optimization, churn prediction, and insolvency risk analysis.\nConsolidated messy data (SQL, JSON, legacy systems) into clean, scalable pipelines, dramatically reducing ad hoc reporting time.\n\n\n\nUnderwriter and Sales Support Specialist\n\nSupported policy underwriting, risk assessments, and sales processes.\nIdentified workflow inefficiencies that later shaped the company’s BI strategy.\nActed as liaison between sales team and underwriting team, building cross-functional knowledge.\nDelivered insight reports manually before automated systems were in place."
-  },
-  {
-    "objectID": "cv.html#certificates",
-    "href": "cv.html#certificates",
-    "title": "CV",
-    "section": "Certificates",
-    "text": "Certificates\n\nGRE\n\n\n\n\nOverall 336\n\n\n\n\nQuant 170\n\n\n\n\nVerbal 166\n\n\n\n\n\n\nIELTS\n\n\n\n\nOverall 8/9\n\n\n\n\nReading 9/9\n\n\n\n\nListening 9/9\n\n\n\n\nWriting 7.5/9\n\n\n\n\nSpeaking 7/9"
+    "text": "Curriculum vitae\n  \n    \n      \n      \n    \n    \n      Download PDF\n      \n    \n  \n  \n    \n      Sep 2025 – Jun 2027   ·   Oxford, UK\n      University of Oxford\n      MPhil in Economics\n      \n        First year\n        74/100 (distinction) · Top 10% in Core Macroeconomics\n      \n      \n        Thesis in progress\n        Expert-Led Information Diffusion and Monetary Policy Transmission: An Age of Information Approach\n        I build a theoretical model to study how information diffusion from experts to households affects the dynamics of output and inflation responses to monetary policy shocks.\n        Supervised by Dr César Barilla and Prof. Martin Ellison\n      \n      \n        Rowing\n        Captain, St Antony’s College Boat Club. I plan training and select crews for 30+ rowers.\n      \n    \n\n    \n      Apr 2025 – Sep 2025   ·   Milan, Italy\n      SDG Group Italy\n      Financial Services Consultant\n      \n        Banking\n        Project-managed the overhaul of a Tier 1 bank’s financial reporting infrastructure. Analyzed legacy data, defined KPIs and designed executive dashboards to track exposures and performance.\n      \n      \n        Client relationships\n        Led client meetings throughout delivery and secured a follow-on project with the bank.\n      \n      \n        Business development\n        Advised on the use of data for acquisition, cross-selling, upselling and retention in insurance proposals. Contributed to pitches that helped secure three engagements with major banks and insurers.\n      \n    \n\n    \n      Sep 2019 – Oct 2024   ·   Milan, Italy\n      Università degli Studi di Milano-Bicocca\n      BSc in Economics\n      \n        Final result\n        Graduated 110/110 magna cum laude.\n      \n      \n        Thesis\n        DSGE Models as Economic Laboratories: Analysis and Applications\n        I implemented and estimated the Smets–Wouters euro-area model in Dynare.\n        Supervised by Prof. Laura Resmini\n      \n    \n\n    \n      Jan 2019 – Sep 2023   ·   Milan, Italy\n      Leonardo Assicurazioni\n      Data Analytics & BI Lead\n      \n        Leadership\n        Founded and scaled the company’s first analytics unit, managing a team of three by January 2023.\n      \n      \n        Predictive modelling\n        Employed predictive models to forecast portfolio performance, churn probability and client insolvency risk, directly supporting capital allocation and risk monitoring.\n      \n      \n        Reporting\n        Consolidated legacy datasets into automated data pipelines. Produced 50+ dashboards adopted by 500+ staff, including tools for revenue forecasting, client segmentation and portfolio trend analysis.\n      \n    \n\n    \n      Dec 2015 – Dec 2018   ·   Milan, Italy\n      Leonardo Assicurazioni\n      Underwriter & Sales Support Specialist\n      \n        Underwriting\n        Supported policy underwriting and risk assessment for retail and SME clients."
   },
   {
     "objectID": "D3/money.html",
@@ -494,7 +473,7 @@
     "href": "articles.html",
     "title": "Research",
     "section": "",
-    "text": "This section presents some of my original work, such as my dissertation (in Italian) and a selection of shorter pieces.\n- Dissertation\n- Behavioural Macro"
+    "text": "This section presents some of my original work, such as my undergrad dissertation (in Italian) and a selection of shorter pieces.\n- Undergrad Dissertation\n- Behavioural Macro"
   },
   {
     "objectID": "data-analysis.html",

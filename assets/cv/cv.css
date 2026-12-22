@@ -1,0 +1,172 @@
+/* Quarto injects an empty title block into custom main elements. */
+#cv > #title-block-header:empty { display: none }
+#cv {
+  --head: 72px;
+  --band: 0px;
+  --ink: #1a1a1a;
+  --edge: #e4e4e4;
+  max-width: 1680px;
+  margin: 0 auto;
+  width: 100%;
+  font-weight: 400;
+  line-height: 1.55;
+}
+#cv.ready { display: grid; grid-template-columns: 47% 53%; align-items: start }
+#cv .cv-timeline {
+  display: flex;
+  flex-direction: column;
+  background: white;
+}
+#cv.ready .cv-timeline {
+  height: calc(100svh - var(--head));
+  position: sticky;
+  top: var(--head);
+  border-right: 1px solid var(--edge);
+  z-index: 3;
+}
+@media (min-width: 761px) {
+  #cv.ready .cv-timeline.sidebar-unpinned { height: 100svh }
+}
+#cv:not(.ready) .field { display: none }
+#cv:not(.ready) article { min-height: auto }
+#cv .field { position: relative; flex: 1; container-type: size; margin: 0 5% 0 clamp(180px, 16vw, 255px) }
+#cv #plot { width: 100%; height: 100%; fill: none }
+#cv #plot path { vector-effect: non-scaling-stroke; stroke: #d5d5d5; stroke-width: .8; stroke-linejoin: round }
+#cv #plot path:last-child { stroke: #343a40; stroke-width: 1.2 }
+#cv .stop {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 40px;
+  height: 40px;
+  transform: translate(-50%, -50%);
+}
+#cv .stop::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 32px;
+  width: calc(var(--x) - 12px);
+  border-top: 1px dotted #ccc;
+  pointer-events: none;
+}
+#cv .stop::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 8px;
+  height: 8px;
+  border: 1.5px solid #343a40;
+  background: white;
+  border-radius: 50%;
+}
+#cv .stop:is([aria-current=step], :hover)::before {
+  background: #343a40;
+  outline: 1px solid #343a40;
+  outline-offset: 3px;
+}
+#cv .label {
+  position: absolute;
+  right: calc(32px + var(--x));
+  top: 50%;
+  transform: translateY(-50%);
+  color: #454545;
+  font-size: 15px;
+  letter-spacing: .5px;
+  white-space: nowrap;
+  text-align: right;
+  padding: 2px 0;
+}
+#cv .label b { display: block; font-size: 16px; font-weight: 500 }
+#cv .label b span::after { content: " - " }
+#cv .label small { display: block; color: #666; font-size: 14px; margin-top: 2px }
+#cv .stop:is([aria-current=step], :hover) :is(.label, small) { color: #343a40 }
+#cv .stop:focus-visible .label { outline: 1px solid; outline-offset: 3px }
+#cv .pdf {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  align-self: center;
+  gap: 9px;
+  margin: 0 0 26px;
+  padding: 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+#cv .pdf svg { width: 17px; fill: none; stroke: currentColor; stroke-width: 1.6 }
+#cv .pdf:hover { text-decoration: underline; text-underline-offset: 4px }
+#cv article {
+  scroll-margin-top: calc(var(--head) + var(--band));
+  padding: clamp(36px, 7vh, 96px) 0;
+  min-height: calc(100svh - var(--head) - var(--band));
+}
+#cv #entries { padding: 0 9%; min-width: 0; overflow-wrap: anywhere }
+#cv.ready article:last-child { min-height: calc(100svh - var(--band)) }
+#cv .cv-meta { font-size: 13px; text-transform: uppercase; color: #666 }
+#cv :is(h2,h4) { font-weight: 600; text-transform: uppercase; letter-spacing: 3px; color: var(--ink) }
+#cv h2 { border: 0; padding: 0; font-size: clamp(25px, 2.1vw, 36px); line-height: 1.3; margin: 28px 0 8px; text-wrap: balance }
+#cv h3 { color: inherit; text-transform: none; letter-spacing: inherit; font-size: 21px; font-weight: 400; margin: 0 0 32px; line-height: 1.35 }
+#cv .cv-detail + .cv-detail { margin-top: 32px }
+#cv h4 { font-size: 13px; margin: 0 0 9px; letter-spacing: 2px }
+#cv em { color: #303030; display: block }
+#cv p { margin: 0 }
+#cv em + p { margin: 12px 0 }
+#cv small { font-size: .85em; letter-spacing: .5px }
+@media (max-width: 1050px) {
+  #cv .cv-meta { font-size: 12px }
+  #cv #entries { padding: 0 7% }
+  #cv .label b { font-size: 15px }
+  #cv .label small { font-size: 13px }
+}
+@media (max-width: 760px) {
+  #cv.ready { --band: clamp(182px, 25svh, 220px); display: block }
+  #cv { font-size: 16px; letter-spacing: .6px }
+  #cv.ready .cv-timeline { height: var(--band); border: none; border-bottom: 1px solid var(--edge) }
+  #cv .field { margin: 0 }
+  #cv .stop::after, #cv .label b span::after { display: none }
+  #cv .label {
+    right: auto;
+    left: 50%;
+    top: calc(50% + 52cqh - var(--y));
+    text-align: center;
+    transform: translateX(-50%);
+    padding: 1px 0;
+    white-space: normal;
+    line-height: 1.25;
+    width: 19.8vw;
+    letter-spacing: 0;
+  }
+  #cv .label b { font-size: clamp(11px, 3.1vw, 14px) }
+  #cv .label b span { display: block }
+  #cv .label small { font-size: clamp(11px, 2.9vw, 13px); letter-spacing: 0 }
+  #cv .pdf { font-size: 12px; margin: 0; padding: 8px 0 }
+  #cv .pdf svg { width: 14px }
+  #cv article { padding: 28px 0 }
+  #cv h2 { margin-top: 18px }
+  #cv h3 { margin-bottom: 24px }
+  #cv .cv-meta { letter-spacing: .45px }
+}
+@media (max-width: 480px) {
+  #quarto-header .navbar-brand-container { max-width: calc(100% - 90px) }
+  #quarto-header .navbar-brand { margin-right: 0; font-size: clamp(13px, 4.5vw, 20px) }
+}
+@media (min-width: 761px) and (max-height: 500px) {
+  #cv .pdf { margin: 0; padding: 4px 0; font-size: 12px }
+  #cv .label b { font-size: 13px }
+  #cv .label small { font-size: 12px; margin-top: 0 }
+}
+@media (max-height: 500px) and (max-width: 760px), print {
+  #cv.ready .cv-timeline { position: static }
+  #cv.ready article { min-height: 0; scroll-margin-top: var(--head) }
+}
+@media print {
+  #cv.ready { display: block }
+  #cv.ready .cv-timeline { display: none }
+}
+

@@ -1,87 +1,112 @@
 ---
-title: "CV"
-format: html
+pagetitle: "CV"
+toc: false
+page-layout: custom
+format:
+  html:
+    css: assets/cv/cv.css
+    anchor-sections: false
+resources:
+  - assets/cv/Resume.pdf
+  - assets/cv/timeline.js
 ---
 
-## Education
+```{=html}
+<main id="cv">
+  <h1 class="visually-hidden">Curriculum vitae</h1>
+  <div class="cv-timeline headroom-target" role="navigation" aria-label="Career timeline">
+    <div class="field">
+      <svg id="plot" aria-hidden="true" viewBox="0 0 1000 1000" preserveAspectRatio="none"></svg>
+      <div id="stops"></div>
+    </div>
+    <a class="pdf" href="assets/cv/Resume.pdf" download="Marco Bernardini - Resume.pdf">
+      Download PDF
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>
+    </a>
+  </div>
+  <div id="entries">
+    <article id="university-of-oxford" data-year="2025" data-name="Oxford">
+      <div class="cv-meta">Sep 2025 – Jun 2027 &nbsp; · &nbsp; Oxford, UK</div>
+      <h2>University of Oxford</h2>
+      <h3>MPhil in Economics</h3>
+      <div class="cv-detail">
+        <h4>First year</h4>
+        <p>74/100 (distinction) · Top 10% in Core Macroeconomics</p>
+      </div>
+      <div class="cv-detail">
+        <h4>Thesis in progress</h4>
+        <em>Expert-Led Information Diffusion and Monetary Policy Transmission: An Age of Information Approach</em>
+        <p>I build a theoretical model to study how information diffusion from experts to households affects the dynamics of output and inflation responses to monetary policy shocks.</p>
+        <small>Supervised by Dr César Barilla and Prof. Martin Ellison</small>
+      </div>
+      <div class="cv-detail">
+        <h4>Rowing</h4>
+        <p>Captain, St Antony’s College Boat Club. I plan training and select crews for 30+ rowers.</p>
+      </div>
+    </article>
 
-### University of Oxford
-MPhil in Economics - Graduation year: 2027
+    <article id="sdg-group-italy" data-year="2025" data-name="SDG Group" data-role="Consultant">
+      <div class="cv-meta">Apr 2025 – Sep 2025 &nbsp; · &nbsp; Milan, Italy</div>
+      <h2>SDG Group Italy</h2>
+      <h3>Financial Services Consultant</h3>
+      <div class="cv-detail">
+        <h4>Banking</h4>
+        <p>Project-managed the overhaul of a Tier 1 bank’s financial reporting infrastructure. Analyzed legacy data, defined KPIs and designed executive dashboards to track exposures and performance.</p>
+      </div>
+      <div class="cv-detail">
+        <h4>Client relationships</h4>
+        <p>Led client meetings throughout delivery and secured a follow-on project with the bank.</p>
+      </div>
+      <div class="cv-detail">
+        <h4>Business development</h4>
+        <p>Advised on the use of data for acquisition, cross-selling, upselling and retention in insurance proposals. Contributed to pitches that helped secure three engagements with major banks and insurers.</p>
+      </div>
+    </article>
 
-### Università degli studi di Milano - Bicocca  
-BSc in Economics - Graduated with 110/110 cum laude  
+    <article id="bicocca" data-year="2019" data-name="Bicocca">
+      <div class="cv-meta">Sep 2019 – Oct 2024 &nbsp; · &nbsp; Milan, Italy</div>
+      <h2>Università degli Studi di Milano-Bicocca</h2>
+      <h3>BSc in Economics</h3>
+      <div class="cv-detail">
+        <h4>Final result</h4>
+        <p>Graduated 110/110 magna cum laude.</p>
+      </div>
+      <div class="cv-detail">
+        <h4>Thesis</h4>
+        <em>DSGE Models as Economic Laboratories: Analysis and Applications</em>
+        <p>I implemented and estimated the Smets–Wouters euro-area model in Dynare.</p>
+        <small>Supervised by Prof. Laura Resmini</small>
+      </div>
+    </article>
 
-## Work Experience
+    <article id="leonardo-assicurazioni" data-year="2019" data-name="Leonardo" data-role="Analytics &amp; BI Lead">
+      <div class="cv-meta">Jan 2019 – Sep 2023 &nbsp; · &nbsp; Milan, Italy</div>
+      <h2>Leonardo Assicurazioni</h2>
+      <h3>Data Analytics &amp; BI Lead</h3>
+      <div class="cv-detail">
+        <h4>Leadership</h4>
+        <p>Founded and scaled the company’s first analytics unit, managing a team of three by January 2023.</p>
+      </div>
+      <div class="cv-detail">
+        <h4>Predictive modelling</h4>
+        <p>Employed predictive models to forecast portfolio performance, churn probability and client insolvency risk, directly supporting capital allocation and risk monitoring.</p>
+      </div>
+      <div class="cv-detail">
+        <h4>Reporting</h4>
+        <p>Consolidated legacy datasets into automated data pipelines. Produced 50+ dashboards adopted by 500+ staff, including tools for revenue forecasting, client segmentation and portfolio trend analysis.</p>
+      </div>
+    </article>
 
-### SDG Group Italy
-#### Financial Services Consultant
-*  Served as Project Manager for a high-impact data solution for a major banking institution,
-overseeing delivery of secure data entry systems, ETL pipelines for structured ingestion and
-executive dashboards tailored for bank leadership. Ensured full project delivery on time and within
-scope, coordinating a cross-functional team of engineers and stakeholders.
-*  Designed and implemented a fully operational custom CRM platform to manage the business
-unit’s pipeline, client segmentation, and opportunity tracking (demo with anonymized data
-available [here](https://abc-demo-version-mb.vercel.app/))
-*  Led the redefinition of the company’s insurance vertical value proposition, working across
-business units to align offerings and strategy.
-*  Co-developed client pitch decks and strategic proposals in collaboration with unit directors;
-actively participated in client meetings and pitch sessions, contributing to 3 successful deal
-closures.
-
-### Leonardo Assicurazioni
-*Leonardo Assicurazioni is a leading insurance distributor with a robust network of over 400 consultants based in Milan. After three years in technical roles, I founded and led the company's data analytics office for five years. I scaled the function from a solo effort to a three-analyst team by 2023, providing direct management and training.*  
-
-#### Data Analytics & BI Lead
-*  Built core reporting tools in Python and 50+ PBI dashboards used by 500+ salespeople and
-100+ staff.
-*  Proposed and implemented KPIs across multiple departments, standardizing performance
-tracking and enabling data-driven decision-making at scale.
-*  Developed predictive models (OLS, KNN, Logistic Regression, Decision Tree) for client
-segmentation, campaign optimization, churn prediction, and insolvency risk analysis.
-*  Consolidated messy data (SQL, JSON, legacy systems) into clean, scalable pipelines,
-dramatically reducing ad hoc reporting time.
-
-#### Underwriter and Sales Support Specialist
-*  Supported policy underwriting, risk assessments, and sales processes.
-*  Identified workflow inefficiencies that later shaped the company’s BI strategy.
-*  Acted as liaison between sales team and underwriting team, building cross-functional
-knowledge.
-*  Delivered insight reports manually before automated systems were in place.
-
-## Certificates
-
-### GRE
-<div class="row">
-<div class="col-lg-12">
-<div class="progress mb-3">
-<div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar" style="width: 99%;">Overall 336</div>
-</div>
-<div class="progress mb-3">
-<div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar" style="width: 100%;">Quant 170</div>
-</div>
-<div class="progress mb-3">
-<div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar" style="width: 98%;">Verbal 166</div>
-</div>
-</div>
-</div>
-
-### IELTS
-<div class="row">
-<div class="col-lg-12">
-<div class="progress mb-3">
-<div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar" style="width: 89%;">Overall 8/9</div>
-</div>
-<div class="progress mb-3">
-<div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar" style="width: 100%;">Reading 9/9</div>
-</div>
-<div class="progress mb-3">
-<div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar" style="width: 100%;">Listening 9/9</div>
-</div>
-<div class="progress mb-3">
-<div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar" style="width: 83%;">Writing 7.5/9</div>
-</div>
-<div class="progress mb-3">
-<div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar" style="width: 78%;">Speaking 7/9</div>
-</div>
-</div>
-</div>
+    <article id="underwriter" data-year="2015" data-name="Leonardo" data-role="Underwriter">
+      <div class="cv-meta">Dec 2015 – Dec 2018 &nbsp; · &nbsp; Milan, Italy</div>
+      <h2>Leonardo Assicurazioni</h2>
+      <h3>Underwriter &amp; Sales Support Specialist</h3>
+      <div class="cv-detail">
+        <h4>Underwriting</h4>
+        <p>Supported policy underwriting and risk assessment for retail and SME clients.</p>
+      </div>
+    </article>
+  </div>
+</main>
+<script defer src="assets/cv/timeline.js"></script>
+```
